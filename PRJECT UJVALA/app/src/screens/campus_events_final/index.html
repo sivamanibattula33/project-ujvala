@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Campus Connect | Campus Events</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        body { font-family: 'Inter', sans-serif; background-color: #f1f7ff; }
+        .headline-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-effect { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body { min-height: max(884px, 100dvh); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+    <!-- TopAppBar -->
+    <header class="w-full top-0 sticky z-50 bg-[#f1f7ff] dark:bg-[#1f2937] flex justify-between items-center px-6 py-4">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden">
+                <img alt="Student profile photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC85giJfM9mU6Gw1Vx4KW60gmit7__WL7HtdqTZWdM_AQcTqZBIUXpdtdeMWp-TUnS-a7D8Mn7Rus9y8UAT4aqX_VdKjXEkGbzVdeXyhmLOtIin1nHgMORqdudrb8IHX04q2HKr7aWEQqZphFbwid0aQYYwdyA5O2flYUrOnI2ruoke4J8vKBOcdtTnaiEmgvN6kjtYJ_KHcJUfwuqoLvCJFMagAwwFMPbpR-wCbx_3u5s7ljiHD6RqbbWVcDc-E-m_rZULTLOU6Y"/>
+            </div>
+            <span class="text-[#04324c] dark:text-[#f1f7ff] font-['Plus_Jakarta_Sans'] font-black tracking-tight text-xl">Campus Connect</span>
+        </div>
+        <div class="flex items-center gap-4">
+            <button class="text-[#006386] dark:text-[#00bdfd] hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+                <span class="material-symbols-outlined" data-icon="celebration">celebration</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 space-y-12 mt-6">
+        <!-- Hero Section: Next Big Event -->
+        <section class="relative overflow-hidden rounded-xl h-[480px] group">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#04324c] via-[#04324c]/40 to-transparent z-10"></div>
+            <img alt="Cultural Fest" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPFR6WOZTeuSQcApRIZ7_1IE98Bo8yPioXyOckxwZEvtCRJzzN5cierEEBDYSHM6rJs84RlZMb1uFWVXW-4Hy3MrdCZsDS5hcEt3Dtnh1QGn5zYXozY9pq9xeg7leq2W6g5Rs9NIKFhL84IzlmpbysmHA1ojgJeDFMGLx8noqnGYqxRjrPtZ15bQhxL-Ty-gaR0m86i2zgx0hKxCi19bKoW-_IzLsn3A_j_r-tcLeJmRq8DAIlLVkWxNN5L5mrYuptAS9IuTwXX1E"/>
+            <div class="absolute inset-0 z-20 flex flex-col justify-end p-8 md:p-12">
+                <div class="inline-flex items-center gap-2 bg-primary-container/90 glass-effect px-4 py-1.5 rounded-full mb-4 w-fit">
+                    <span class="material-symbols-outlined text-[16px] text-white" style="font-variation-settings: 'FILL' 1;">star</span>
+                    <span class="font-label text-white text-[12px] font-bold uppercase tracking-widest">Featured Event</span>
+                </div>
+                <h1 class="headline-font text-white text-5xl md:text-7xl font-extrabold tracking-tighter mb-4 leading-none">Annual Cultural<br/>Fest 2024</h1>
+                <p class="text-white/80 font-body text-lg max-w-xl mb-8">Experience the most energetic weekend of the year. Music, arts, and innovation collide in a celebration of student spirit.</p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-gradient-to-br from-primary to-primary-dim text-white px-8 py-4 rounded-full font-headline font-bold text-lg shadow-lg hover:opacity-90 transition-all active:scale-95">
+                        Grab Early Access
+                    </button>
+                    <button class="bg-white/10 glass-effect text-white px-8 py-4 rounded-full font-headline font-bold text-lg hover:bg-white/20 transition-all active:scale-95 border border-white/20">
+                        View Schedule
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Achievements: Bento Grid -->
+        <section>
+            <div class="flex items-end justify-between mb-8">
+                <div>
+                    <span class="font-label text-primary font-bold tracking-widest uppercase text-xs mb-2 block">Our Pride</span>
+                    <h2 class="headline-font text-3xl font-extrabold text-[#04324c] tracking-tight">Recent Achievements</h2>
+                </div>
+                <button class="text-primary font-headline font-bold flex items-center gap-2 group">
+                    View All Success Stories
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+                </button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Achievement 1 -->
+                <div class="md:col-span-2 bg-white p-8 rounded-xl relative overflow-hidden group shadow-[0_8px_24px_rgba(4,50,76,0.06)] border border-[#c0e1ff]/30">
+                    <div class="relative z-10 flex flex-col justify-between h-full min-h-[280px]">
+                        <div>
+                            <div class="w-12 h-12 bg-[#cbe6ff] rounded-xl flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary text-3xl" data-icon="code">code</span>
+                            </div>
+                            <h3 class="headline-font text-2xl font-bold text-[#04324c] mb-2">National Hackathon Gold</h3>
+                            <p class="text-[#3b5f7c] font-body">Our engineering team "Binary Stars" secured 1st place in the National Sustainable Tech Challenge.</p>
+                        </div>
+                        <div class="flex items-center gap-3 mt-6">
+                            <div class="flex -space-x-3">
+                                <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5LAdnTnv-aT6vdTMLK0K0NxR2JSIVgDYT0wRidK_iGvEa3noUpr4jY8R7kgnVvV783x2VwhQzqsvMEpIqKm_nGMFnkgmup3V-TLm2zAZGr4Jp4qs1PXaTQnwTlPJlbHQIysno5n4w7Zwn2eAmCekHHBmvNovqi5VAGYYj6XO-QHmSt64hwkGz0sCtC-UmeKfeugjhntDa0JFjycN8SD4FhMMADir7nKZ6niQeGEH3BX7wDEPUV1KSBUYWJZ-PcAMj5TJVo957GpM"/>
+                                <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH8xg5frSyOe4NnXGs2eLEtPhcXoXXJN5cI8gHZki_IkyJ50dHeR6P1hI_aBPfxbiiE1nJ-XbvUYpuyPMlpoDKEtnWtSSaWYWUBFC9BJtQzlU1DPda8aiuBCw0AV5BEXOfNeNDjt6AwoiLtx8VXk5a7v2fvtUxP0x854p2ScYOBR0DWp7zcs-Yts5BylCt9B0viFdHXuqPEZUhMke9WPQrPDDYUD5FnIPII94fEqakN0SBf7xgSfWUIwRlRMNFIqaKX3LItjzYhwQ"/>
+                                <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb7f7PTcvkzSJOdEC8gGJ0FXvQouNX7cFsQAdRoUdv0tGXG7ceg5zL1QRuaLevRM0YKfDRgSQmOh7fE4q9OiMxu6EW5xxyVGM5TMD3sCjgGbrgq_wT0bN195QHz80OBbjoXg7po3op9_loHygWXdYBY3iN06e0xRl5Kxcnui6SO1LwXj208WNE_Fk9azs5VPYBpMu4h3NnBMJpkINgDdUHVcowZLGD0TStQkaoV0YgVzXEOUzxHy8oWMUMprrIAqT739cbCQO97uE"/>
+                            </div>
+                            <span class="text-xs font-bold text-primary">+2 more contributors</span>
+                        </div>
+                    </div>
+                    <div class="absolute top-0 right-0 w-1/3 h-full opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="material-symbols-outlined text-[180px] rotate-12 text-[#00bdfd]" data-icon="emoji_events">emoji_events</span>
+                    </div>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="bg-primary/10 p-8 rounded-xl flex flex-col justify-between text-[#003549] relative overflow-hidden border border-primary/20">
+                    <div class="relative z-10">
+                        <span class="material-symbols-outlined text-4xl mb-6 text-primary" data-icon="sports_basketball">sports_basketball</span>
+                        <h3 class="headline-font text-2xl font-bold mb-2">Inter-Collegiate Basket Victory</h3>
+                        <p class="font-body opacity-80">Azure Lions defeated Zenith University with a record-breaking lead of 24 points.</p>
+                    </div>
+                    <div class="mt-8">
+                        <span class="text-3xl font-black headline-font text-primary">82 - 58</span>
+                    </div>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="bg-[#cbceff] p-8 rounded-xl flex flex-col justify-between text-[#343d96]">
+                    <div>
+                        <span class="material-symbols-outlined text-4xl mb-6" data-icon="palette">palette</span>
+                        <h3 class="headline-font text-2xl font-bold mb-2">Global Art Biennale</h3>
+                        <p class="font-body opacity-80">Three of our fine arts seniors selected for the prestigious Tokyo International Student Showcase.</p>
+                    </div>
+                    <button class="mt-8 flex items-center gap-2 font-bold group">
+                        See Portfolio
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="trending_flat">trending_flat</span>
+                    </button>
+                </div>
+
+                <!-- Achievement 4 -->
+                <div class="md:col-span-2 bg-[#e7f2ff] p-8 rounded-xl flex flex-col md:flex-row gap-8 items-center border border-[#d6ebff]">
+                    <div class="flex-1">
+                        <div class="inline-flex bg-[#04324c]/10 px-3 py-1 rounded-lg text-[10px] font-bold uppercase tracking-tighter mb-4 text-[#04324c]">Ongoing Research</div>
+                        <h3 class="headline-font text-2xl font-bold text-[#04324c] mb-2">Patent for Hybrid Solar Cells</h3>
+                        <p class="text-[#3b5f7c] font-body">The Green Lab has filed for a provisional patent on high-efficiency perovskite-based solar arrays.</p>
+                    </div>
+                    <div class="w-full md:w-48 h-32 bg-white rounded-lg flex items-center justify-center shadow-sm">
+                        <span class="material-symbols-outlined text-5xl text-[#577b98]" data-icon="science">science</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="pb-12">
+            <div class="flex items-center justify-between mb-8">
+                <div>
+                    <span class="font-label text-primary font-bold tracking-widest uppercase text-xs mb-2 block">Captured Moments</span>
+                    <h2 class="headline-font text-3xl font-extrabold text-[#04324c] tracking-tight">Gallery</h2>
+                </div>
+            </div>
+            <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+                <!-- Gallery Item -->
+                <div class="break-inside-avoid rounded-xl overflow-hidden group shadow-md border border-white/50">
+                    <img alt="Graduation" class="w-full group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6nY_AGKApCBS4C6ZqgLByLzYAs_j2J2URYaoHb_ZeoWTDMbbV7aObmnUTQkOI7o46esXcYUMOQOd2rhLZvdHYZ7gue5_1ab4OXQcyiZsVBNn5NXiM_pASjyzm-qpcazZe3YdTEOzqZs3zAEIu2Lwo20JZYxYsxWOtI_TltgMlnrQhCDilkqjGrlF3TYET2I9qgLhGIk0XYKBoSljIOATcMu4eh07t4vF2hRB8NZx9OZtR3mKcIxExxVGMwbuPm7lxgPpoa2o7E-w"/>
+                </div>
+                <!-- Gallery Item -->
+                <div class="break-inside-avoid rounded-xl overflow-hidden group shadow-md border border-white/50">
+                    <img alt="Study Group" class="w-full group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf6FrZxGM6zZQIp9FfgDVjoFwPs1AdZQz8uDTLpy16CH3Vlz-RSX3dSXXyK6PzsUMBoUWW11QERk_lR65iJWgXkYDf_85G1vRho8iaqyyq4hcYVNW-ObE3TJa3kHYPQHtRU6xmvYYilWLh4vHteZNFHk3ajEztezZJPNGA-N5zETlz2uLMl5RevK12uLNEjnfVKCTQtlwpdsKoqz1a3-R3OClZlAl0jpNSJpJL4G0Dc-Pvkj3Z8-cxAsjeyAs0PRtcot9uyPpurf8"/>
+                </div>
+                <!-- Gallery Item -->
+                <div class="break-inside-avoid rounded-xl overflow-hidden group shadow-md border border-white/50">
+                    <img alt="Sports Day" class="w-full group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnzu-5TdThBA1ctnc5Y_jGOmFyB3iKlXC2ZlUSVMkYSFNEoZ2IoaBqqOf8SY8NUs7JEqf4xUisgcku-XD0_BI6woz1ZE4ztvPfiGpiU395bnx3C9IaLP9BSms4CjE5J9JD_VUCW0VOWPThRzo6doQ4gYuJIYWIhdBv0DkxoIxyu3vX3GQ6AGU8T9yO0UiWQ5R3NbXG8lUSFhNp7EMCPNkieS3RkN8Wj1l6anQoaMu4b4WzQ9qlIlAeTK7LTnl5RguVSixhih9cv9I"/>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- BottomNavBar -->
+    <nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff]/80 dark:bg-[#04324c]/90 backdrop-blur-lg shadow-[0_-8px_24px_rgba(4,50,76,0.08)] rounded-t-[24px] z-50">
+        <a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../student_dashboard_final/index.html">
+            <span class="material-symbols-outlined">home</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../academics_analytics_final/index.html">
+            <span class="material-symbols-outlined">analytics</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Academics</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../smart_attendance_final/index.html">
+            <span class="material-symbols-outlined">sensors</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Attendance</span>
+        </a>
+        <a class="flex flex-col items-center justify-center bg-[#00bdfd] text-white rounded-[16px] px-5 py-2 active:scale-90 duration-300" href="../profile_support_hub_final/index.html">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Profile</span>
+        </a>
+    </nav>
+    <script type="module" src="/src/app.js"></script>
+</body>
+</html>

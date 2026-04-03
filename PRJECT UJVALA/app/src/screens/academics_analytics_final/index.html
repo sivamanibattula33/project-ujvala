@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Academic Performance | Campus Connect</title>
+<link rel="stylesheet" href="/src/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container/30">
+<!-- TopAppBar Execution -->
+<header class="fixed top-0 w-full z-50 bg-[#f1f7ff]/80 dark:bg-[#04324c]/80 backdrop-blur-md shadow-[0_8px_24px_rgba(4,50,76,0.06)]">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="Student" class="w-full h-full object-cover" data-alt="Close-up portrait of a young male student smiling in a modern university setting with soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQLTOLF3eH3JoAIcGafG79UU5NV_tkIFj76yKeYGGfp6rjNH6Rsm_ODGmjSVdxJK5uG8LcgjHvmqv6tV5iYi_2-ilgAENISEN2ZzhONKxFi8VehrQS-ODeiyslPDtxG3ZmAMmU-GPKQSF51diCy1McHYb5HS8J6xvjztJZq0Rpi5O5m-V7jr3hhPEAZXQP-ghR0TOYfzP0wg6MhPejXT46JlbwM9fvug3qDtCnHsydKC50R7r3vszlzIeRQcIEy-iyNOnoUFgZO-U"/>
+</div>
+<h1 class="font-headline font-extrabold text-2xl tracking-tight text-[#04324c] dark:text-[#f1f7ff]">Campus Connect</h1>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-[#006386] font-semibold text-sm transition-colors duration-200" href="../student_dashboard_final/index.html">Home</a>
+<a class="text-[#04324c]/60 hover:text-[#006386] font-semibold text-sm transition-colors duration-200" href="../academics_analytics_final/index.html">Academics</a>
+<a class="text-[#04324c]/60 hover:text-[#006386] font-semibold text-sm transition-colors duration-200" href="../smart_attendance_final/index.html">Attendance</a>
+<a class="text-[#04324c]/60 hover:text-[#006386] font-semibold text-sm transition-colors duration-200" href="../profile_support_hub_final/index.html">Profile</a>
+</nav>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl hover:bg-[#e7f2ff] dark:hover:bg-[#006386]/20 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[#006386] dark:text-[#00bdfd]" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Section: GPA Display -->
+<section class="mb-10">
+<div class="flex flex-col md:flex-row gap-6">
+<!-- Main GPA Card -->
+<div class="flex-1 bg-surface-container-lowest rounded-3xl p-8 shadow-[0_8px_24px_rgba(4,50,76,0.06)] relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/10 rounded-full -mr-20 -mt-20 blur-3xl group-hover:bg-primary-container/20 transition-all duration-700"></div>
+<div class="relative z-10">
+<span class="font-label text-[10px] font-bold uppercase tracking-widest text-primary mb-2 block">Current Standing</span>
+<h2 class="font-headline font-bold text-4xl text-on-surface mb-6">Academic Excellence</h2>
+<div class="flex items-baseline gap-4">
+<span id="aca-gpa" class="text-7xl font-headline font-extrabold text-primary tracking-tighter">-.--</span>
+<div class="flex flex-col">
+<span class="text-on-surface-variant font-semibold text-lg">Cumulative GPA</span>
+<span class="text-primary-fixed-dim text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+                                    +0.2 from last semester
+                                </span>
+</div>
+</div>
+<div class="mt-8 flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-6 py-3 rounded-full font-semibold text-sm shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+                                View Full Transcript
+                            </button>
+<a href="../syllabus_final/index.html" class="bg-surface-container-high text-primary px-6 py-3 rounded-full font-semibold text-sm active:scale-95 transition-transform flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-sm">menu_book</span>
+                                View Detailed Syllabus
+                            </a>
+<a href="../assignments_final/index.html" class="bg-surface-container-high text-on-surface-variant px-6 py-3 rounded-full font-semibold text-sm active:scale-95 transition-transform flex items-center justify-center">
+                                My Assignments
+                            </a>
+</div>
+</div>
+</div>
+<!-- Prediction Card -->
+<div class="md:w-1/3 bg-primary-container rounded-3xl p-8 text-on-primary-container relative overflow-hidden">
+<span class="material-symbols-outlined text-6xl absolute -bottom-4 -right-4 opacity-20 rotate-12" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label text-[10px] font-bold uppercase tracking-widest text-on-primary-container/60 mb-4 block">Actionable Insights</span>
+<h3 class="font-headline font-bold text-2xl mb-4 leading-tight">Growth Roadmap</h3>
+<p class="text-sm opacity-90 mb-6 leading-relaxed">Strategic focus areas identified to optimize your semester performance and bridge learning gaps.</p>
+<div class="space-y-4"><!-- Subjects Needing Attention -->
+<div class="bg-amber-400/20 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-tighter block opacity-80">Subject Needing Attention</span>
+<span id="aca-ml-weakness" class="font-headline font-bold text-lg">Calculating...</span>
+</div>
+<span class="material-symbols-outlined text-amber-200" data-icon="priority_high">priority_high</span>
+</div>
+<div class="flex justify-between text-xs font-semibold mb-1">
+<span>Current Progress</span>
+<span id="aca-ml-prob">--%</span>
+</div>
+<div class="h-1.5 w-full bg-white/10 rounded-full">
+<div id="aca-ml-prob-bar" class="h-full bg-amber-400 rounded-full transition-all duration-1000" style="width: 0%"></div>
+</div>
+</div>
+<!-- Placement Companies Roadmap -->
+<div class="bg-[#003e56]/30 backdrop-blur-md p-4 rounded-2xl border border-white/10">
+<span class="text-[10px] font-bold uppercase tracking-tighter block mb-3 opacity-80">ML Target Companies</span>
+<ul id="aca-ml-companies" class="space-y-3">
+<!-- JS Will Inject Companies Here -->
+<li class="flex items-center gap-3 animate-pulse">
+<div class="w-5 h-5 rounded-full border border-white/30 flex items-center justify-center"></div>
+<span class="text-xs font-medium opacity-60">Scanning placement data...</span>
+</li>
+</ul>
+</div></div>
+</div>
+</div>
+</section>
+<!-- Subject Performance Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline font-bold text-xl px-2">Subject-wise Mastery</h3>
+<span class="text-xs font-label uppercase tracking-widest text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full">Current Semester</span>
+</div>
+<div id="aca-subjects-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- JS Will Loop Subject Data Here -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-[0_4px_12px_rgba(4,50,76,0.04)] animate-pulse">
+<div class="h-4 bg-surface-container-low rounded max-w-[200px] mb-4"></div>
+<div class="h-8 bg-surface-container-low rounded max-w-[100px] mb-8"></div>
+<div class="h-2 bg-surface-container-low rounded w-full"></div>
+</div>
+</div>
+</div>
+<!-- Recent Activity/Mini Chart Sidebar -->
+<div class="flex flex-col gap-6">
+<h3 class="font-headline font-bold text-xl px-2">Knowledge Graph</h3>
+<div class="flex-1 bg-surface-container-low rounded-3xl p-6 relative flex flex-col items-center justify-center overflow-hidden">
+<!-- Aesthetic Vector Background Placeholder -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img alt="Abstract Data Chart" class="w-full h-full object-cover" data-alt="Modern abstract minimalist line chart showing upward trend with soft blue and white colors on a clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoWpGvp7Cgw5FfQzKVF1TzEZlzT63t7lZXX0flstygSPbXWksdjaJgAOzOmLpkHpoW3JAqgYyzlIcC1-LCrg29menju_J86oV3LxtYZ8Xb8uGp7hgxRDUiPEJZJ31cjTcK9jbprg-1OdtPh16VAFwqBURUL7v_q0zb2h9AEKnTqK0eQ6UPA1z3lGDOBI1_j4Wvvhp15A4p8i7Upx7EredsRmdxVvhitAC-iIkNqkFZjxgclohrzTNGvhWeY3azyfdx-veR4ZOxg4M"/>
+</div>
+<div class="relative z-10 w-full text-center">
+<div class="mb-4 inline-flex items-center gap-2 px-3 py-1 bg-primary/10 rounded-full">
+<span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Live Analysis</span>
+</div>
+<p id="aca-kg-skill" class="text-on-surface-variant text-sm mb-6">Loading advanced AI predictive analysis...</p>
+<div class="flex justify-around items-end h-32 w-full gap-2 px-4">
+<div class="w-4 bg-primary-container/40 rounded-t-lg h-[40%]"></div>
+<div class="w-4 bg-primary-container/60 rounded-t-lg h-[60%]"></div>
+<div class="w-4 bg-primary-container/40 rounded-t-lg h-[30%]"></div>
+<div class="w-4 bg-primary-container/80 rounded-t-lg h-[85%]"></div>
+<div class="w-4 bg-primary rounded-t-lg h-[95%]"></div>
+</div>
+<div class="flex justify-around w-full mt-2">
+<span class="text-[8px] font-bold text-on-surface-variant">MON</span>
+<span class="text-[8px] font-bold text-on-surface-variant">TUE</span>
+<span class="text-[8px] font-bold text-on-surface-variant">WED</span>
+<span class="text-[8px] font-bold text-on-surface-variant">THU</span>
+<span class="text-[8px] font-bold text-on-surface-variant">FRI</span>
+</div>
+</div>
+</div>
+<!-- Live Status Chip Component -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl flex items-center gap-4 shadow-sm">
+<div class="relative">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="school">school</span>
+</div>
+<span class="absolute -top-1 -right-1 w-4 h-4 bg-green-500 rounded-full border-2 border-white flex items-center justify-center">
+<span class="w-1.5 h-1.5 bg-white rounded-full animate-ping"></span>
+</span>
+</div>
+<div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant block">Ongoing Class</span>
+<p class="text-sm font-bold text-on-surface">Advanced ML Workshop</p>
+</div>
+</div>
+</div>
+
+<!-- AI-Powered Learning Assistant -->
+<section class="px-6 py-8 max-w-7xl mx-auto w-full">
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-sm border border-slate-100">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline font-extrabold text-2xl text-on-surface flex items-center gap-3">
+<span class="material-symbols-outlined text-primary bg-primary-container/20 p-2 rounded-xl">psychology</span>
+AI Learning Assistant
+</h2>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold">Powered by AI</span>
+</div>
+
+<!-- AI Feature Tabs -->
+<div class="flex gap-2 mb-6 bg-slate-100 p-1 rounded-xl w-fit overflow-x-auto">
+<button onclick="showAITab('study-plan')" id="study-plan-tab" class="ai-tab px-4 py-2 rounded-lg text-sm font-medium transition-all whitespace-nowrap bg-white shadow-sm text-primary">
+Study Plan
+</button>
+<button onclick="showAITab('career')" id="career-tab" class="ai-tab px-4 py-2 rounded-lg text-sm font-medium transition-all whitespace-nowrap text-slate-600 hover:text-slate-800">
+Career Guidance
+</button>
+<button onclick="showAITab('improvement')" id="improvement-tab" class="ai-tab px-4 py-2 rounded-lg text-sm font-medium transition-all whitespace-nowrap text-slate-600 hover:text-slate-800">
+Improvement Tips
+</button>
+</div>
+
+<!-- AI Content Area -->
+<div id="ai-content" class="min-h-[200px]">
+<!-- Study Plan Tab -->
+<div id="study-plan-content" class="ai-content-panel">
+<div class="text-center py-8">
+<span class="material-symbols-outlined text-4xl text-slate-300 mb-2">schedule</span>
+<p class="text-slate-500 mb-4">Get your personalized AI study plan</p>
+<button onclick="generateStudyPlan()" class="px-6 py-3 bg-primary text-white rounded-xl text-sm font-medium hover:bg-primary/90 transition-colors active:scale-95">
+Generate Study Plan
+</button>
+</div>
+</div>
+
+<!-- Career Guidance Tab -->
+<div id="career-content" class="ai-content-panel hidden">
+<div class="text-center py-8">
+<span class="material-symbols-outlined text-4xl text-slate-300 mb-2">trending_up</span>
+<p class="text-slate-500 mb-4">Discover career paths based on your performance</p>
+<button onclick="generateCareerGuidance()" class="px-6 py-3 bg-primary text-white rounded-xl text-sm font-medium hover:bg-primary/90 transition-colors active:scale-95">
+Get Career Guidance
+</button>
+</div>
+</div>
+
+<!-- Improvement Tips Tab -->
+<div id="improvement-content" class="ai-content-panel hidden">
+<div class="text-center py-8">
+<span class="material-symbols-outlined text-4xl text-slate-300 mb-2">lightbulb</span>
+<p class="text-slate-500 mb-4">Personalized tips to improve your academic performance</p>
+<button onclick="generateImprovementTips()" class="px-6 py-3 bg-primary text-white rounded-xl text-sm font-medium hover:bg-primary/90 transition-colors active:scale-95">
+Get Improvement Tips
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<!-- BottomNavBar Execution -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff]/80 dark:bg-[#04324c]/90 backdrop-blur-lg rounded-t-[24px] z-50 shadow-[0_-8px_24px_rgba(4,50,76,0.08)]">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all active:scale-90 duration-300" href="../student_dashboard_final/index.html">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<!-- Academics (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-[#00bdfd] text-white rounded-[16px] px-5 py-2 transition-all active:scale-90 duration-300" href="../academics_analytics_final/index.html">
+<span class="material-symbols-outlined mb-1" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider">Academics</span>
+</a>
+<!-- Attendance -->
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all active:scale-90 duration-300" href="../smart_attendance_final/index.html">
+<span class="material-symbols-outlined mb-1" data-icon="sensors">sensors</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider">Attendance</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all active:scale-90 duration-300" href="../profile_support_hub_final/index.html">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+
+<!-- AI Functionality Script -->
+<script>
+// AI Tab Management
+function showAITab(tabName) {
+    // Hide all content panels
+    document.querySelectorAll('.ai-content-panel').forEach(panel => {
+        panel.classList.add('hidden');
+    });
+    
+    // Remove active state from all tabs
+    document.querySelectorAll('.ai-tab').forEach(tab => {
+        tab.classList.remove('bg-white', 'shadow-sm', 'text-primary');
+        tab.classList.add('text-slate-600', 'hover:text-slate-800');
+    });
+    
+    // Show selected content panel
+    document.getElementById(tabName + '-content').classList.remove('hidden');
+    
+    // Add active state to selected tab
+    const activeTab = document.getElementById(tabName + '-tab');
+    activeTab.classList.add('bg-white', 'shadow-sm', 'text-primary');
+    activeTab.classList.remove('text-slate-600', 'hover:text-slate-800');
+}
+
+// AI API Functions
+async function generateStudyPlan() {
+    const content = document.getElementById('study-plan-content');
+    showLoading(content, 'Generating your personalized study plan...');
+    
+    try {
+        const response = await fetch('http://localhost:3000/api/academic/ai/study-plan/STUDENT001', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' }
+        });
+        
+        const result = await response.json();
+        if (result.success) {
+            showAIContent(content, result.data, 'study-plan');
+        } else {
+            showError(content, 'Failed to generate study plan');
+        }
+    } catch (error) {
+        console.error('Error generating study plan:', error);
+        showError(content, 'Unable to connect to AI service');
+    }
+}
+
+async function generateCareerGuidance() {
+    const content = document.getElementById('career-content');
+    showLoading(content, 'Analyzing career opportunities...');
+    
+    try {
+        const response = await fetch('http://localhost:3000/api/academic/ai/career-guidance/STUDENT001', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' }
+        });
+        
+        const result = await response.json();
+        if (result.success) {
+            showAIContent(content, result.data, 'career');
+        } else {
+            showError(content, 'Failed to generate career guidance');
+        }
+    } catch (error) {
+        console.error('Error generating career guidance:', error);
+        showError(content, 'Unable to connect to AI service');
+    }
+}
+
+async function generateImprovementTips() {
+    const content = document.getElementById('improvement-content');
+    showLoading(content, 'Preparing personalized improvement tips...');
+    
+    try {
+        const response = await fetch('http://localhost:3000/api/academic/ai/improvement-tips/STUDENT001', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' }
+        });
+        
+        const result = await response.json();
+        if (result.success) {
+            showAIContent(content, result.data, 'improvement');
+        } else {
+            showError(content, 'Failed to generate improvement tips');
+        }
+    } catch (error) {
+        console.error('Error generating improvement tips:', error);
+        showError(content, 'Unable to connect to AI service');
+    }
+}
+
+function showLoading(content, message) {
+    content.innerHTML = `
+        <div class="flex items-center justify-center py-12">
+            <div class="animate-spin w-6 h-6 border-2 border-primary border-t-transparent rounded-full"></div>
+            <span class="ml-2 text-slate-500">${message}</span>
+        </div>
+    `;
+}
+
+function showAIContent(content, data, type) {
+    const iconMap = {
+        'study-plan': 'schedule',
+        'career': 'trending_up',
+        'improvement': 'lightbulb'
+    };
+    
+    content.innerHTML = `
+        <div class="space-y-4">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="material-symbols-outlined text-primary bg-primary-container/20 p-2 rounded-xl">${iconMap[type]}</span>
+                <h3 class="font-bold text-lg text-on-surface">AI-Generated Insights</h3>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4">
+                <pre class="whitespace-pre-wrap text-sm text-slate-700 leading-relaxed font-sans">${data}</pre>
+            </div>
+            <button onclick="regenerateAIContent('${type}')" class="px-4 py-2 bg-primary text-white rounded-lg text-sm font-medium hover:bg-primary/90 transition-colors active:scale-95">
+                Regenerate
+            </button>
+        </div>
+    `;
+}
+
+function showError(content, message) {
+    content.innerHTML = `
+        <div class="text-center py-8">
+            <span class="material-symbols-outlined text-4xl text-red-300 mb-2">error</span>
+            <p class="text-red-500 mb-4">${message}</p>
+            <button onclick="location.reload()" class="px-4 py-2 bg-red-500 text-white rounded-lg text-sm font-medium hover:bg-red-600 transition-colors">
+                Try Again
+            </button>
+        </div>
+    `;
+}
+
+function regenerateAIContent(type) {
+    if (type === 'study-plan') generateStudyPlan();
+    else if (type === 'career') generateCareerGuidance();
+    else if (type === 'improvement') generateImprovementTips();
+}
+</script>
+
+<script type="module" src="/src/app.js"></script>
+</body></html>

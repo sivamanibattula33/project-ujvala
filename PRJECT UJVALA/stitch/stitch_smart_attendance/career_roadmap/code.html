@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#c0e1ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "tertiary-container": "#def5f8",
+              "on-tertiary": "#e0f7fa",
+              "on-tertiary-fixed-variant": "#53686b",
+              "surface-container-low": "#e7f2ff",
+              "on-error-container": "#570008",
+              "primary-fixed": "#00bdfd",
+              "error": "#b31b25",
+              "background": "#f1f7ff",
+              "inverse-surface": "#00101c",
+              "on-primary-container": "#003549",
+              "surface-variant": "#c0e1ff",
+              "tertiary-fixed": "#def5f8",
+              "secondary-dim": "#3d469f",
+              "error-dim": "#9f0519",
+              "tertiary-fixed-dim": "#d0e7ea",
+              "outline-variant": "#8db1d1",
+              "on-primary": "#e7f5ff",
+              "inverse-on-surface": "#7da1c0",
+              "secondary-container": "#cbceff",
+              "surface": "#f1f7ff",
+              "primary-container": "#00bdfd",
+              "surface-tint": "#006386",
+              "on-surface-variant": "#3b5f7c",
+              "tertiary": "#4a5f62",
+              "primary-dim": "#005675",
+              "inverse-primary": "#00bdfd",
+              "surface-dim": "#afd9ff",
+              "error-container": "#fb5151",
+              "secondary": "#4953ac",
+              "on-primary-fixed": "#001a27",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#cbe6ff",
+              "secondary-fixed": "#cbceff",
+              "secondary-fixed-dim": "#babfff",
+              "primary": "#006386",
+              "on-surface": "#04324c",
+              "surface-container": "#d6ebff",
+              "on-tertiary-container": "#495e60",
+              "surface-bright": "#f1f7ff",
+              "outline": "#577b98",
+              "on-secondary-fixed": "#1f2882",
+              "on-error": "#ffefee",
+              "on-tertiary-fixed": "#374b4e",
+              "tertiary-dim": "#3e5356",
+              "on-background": "#04324c",
+              "primary-fixed-dim": "#00afea",
+              "on-primary-fixed-variant": "#003e56",
+              "on-secondary-container": "#343d96",
+              "on-secondary": "#f3f1ff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .roadmap-line {
+            background: linear-gradient(180deg, #00bdfd 0%, #006386 100%);
+        }
+        .glass-card {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f1f7ff] dark:bg-slate-950 backdrop-blur-xl bg-opacity-80 flex items-center justify-between px-6 h-16 w-full no-border bg-gradient-to-b from-[#f1f7ff] to-transparent">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden ring-2 ring-primary-container">
+<img alt="student profile" data-alt="Portrait of a young male university student with a friendly expression in a modern indoor campus setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWG7fhS0KGMEo613C5TX-NjXh42shnjIkmSG0F_EZvwHcaCMZD6QihqjvEoZ2vUIirdrbrup02zN5lKcIGKOSARN3devlrOQBS9l01IHOz3qW-fzXGubT5MR6zFdfAlxdeDXhmvzulqbN0iigQwP8btwbyO_p4OaY_M4Axvkv2ITir7jEi6CpSLNGDAPebqi9Pug5n3K-K_4WpIplT9-934HJRYRH-LuTDlkR1P72iuLvwSfqWc4f2VzMvrEgwj9M4J-kDqNvXtx0"/>
+</div>
+<h1 class="text-xl font-extrabold text-[#006386] dark:text-[#00bdfd] tracking-tighter font-headline">Campus Curator</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[#006386] dark:text-[#00bdfd]">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Hero Strategy Section -->
+<section class="mb-10">
+<span class="text-[10px] font-medium tracking-wide uppercase text-primary mb-2 block font-label">Pathfinder Alpha</span>
+<h2 class="text-4xl font-extrabold font-headline text-on-surface leading-tight tracking-tight mb-4">Your Career Roadmap</h2>
+<div class="surface-container-low rounded-xl p-5 flex items-center gap-4">
+<div class="bg-primary-container p-3 rounded-lg text-on-primary-container">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-on-surface">B.Tech Computer Science</p>
+<p class="text-xs text-on-surface-variant opacity-80">Targeting: Senior Software Architect</p>
+</div>
+</div>
+</section>
+<!-- The Roadmap Timeline -->
+<div class="relative pl-8">
+<!-- Central Vertical Line -->
+<div class="absolute left-[15px] top-4 bottom-4 w-1 roadmap-line rounded-full opacity-20"></div>
+<!-- Milestone 1: Foundation (Completed) -->
+<div class="relative mb-12">
+<div class="absolute -left-[25px] top-1 w-5 h-5 rounded-full bg-primary flex items-center justify-center ring-4 ring-surface">
+<span class="material-symbols-outlined text-white text-[14px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="surface-container-lowest rounded-xl p-5 shadow-[0_8px_24px_rgba(4,50,76,0.06)]">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase font-label">Semester 1-2</span>
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] px-2 py-0.5 rounded-full font-bold">COMPLETED</span>
+</div>
+<h3 class="font-headline font-bold text-on-surface mb-2">Core Foundations</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Mastery of Data Structures, Algorithms, and Discrete Mathematics.</p>
+</div>
+</div>
+<!-- Milestone 2: Current Focus -->
+<div class="relative mb-12">
+<!-- Pulsing Indicator for Active Step -->
+<div class="absolute -left-[25px] top-1 w-5 h-5 rounded-full bg-primary-container flex items-center justify-center ring-4 ring-surface animate-pulse">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<div class="surface-container-lowest rounded-xl p-1 shadow-xl border border-primary-container/20">
+<div class="p-4 bg-primary-container/5 rounded-lg">
+<div class="flex justify-between items-start mb-3">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase font-label">Semester 3-4</span>
+<span class="bg-primary text-white text-[10px] px-2 py-0.5 rounded-full font-bold">ACTIVE PATH</span>
+</div>
+<h3 class="font-headline font-bold text-on-surface text-lg mb-2">Internship Prep</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4">Portfolio building, technical mock interviews, and LinkedIn optimization.</p>
+<!-- Mini Checklist for Active Milestone -->
+<div class="space-y-3 pt-2">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span class="text-xs font-medium text-on-surface">Resume Review</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-lg">radio_button_unchecked</span>
+<span class="text-xs font-medium text-on-surface">LeetCode 100 Challenges</span>
+</div>
+<div class="flex items-center gap-3 opacity-60">
+<span class="material-symbols-outlined text-outline text-lg">radio_button_unchecked</span>
+<span class="text-xs font-medium text-on-surface">Github Project Deployment</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Milestone 3: Future Step -->
+<div class="relative mb-12">
+<div class="absolute -left-[25px] top-1 w-5 h-5 rounded-full bg-surface-container-high ring-4 ring-surface"></div>
+<div class="surface-container-low rounded-xl p-5">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] font-bold text-on-surface-variant tracking-widest uppercase font-label">Semester 5</span>
+<span class="material-symbols-outlined text-on-surface-variant text-sm">lock</span>
+</div>
+<h3 class="font-headline font-bold text-on-surface mb-2">Skill Certification</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">AWS Cloud Practitioner or Google Professional Cloud Developer certification window.</p>
+<div class="mt-4 flex gap-2 overflow-x-auto pb-2">
+<span class="bg-surface-container-lowest px-3 py-1 rounded-full text-[10px] font-semibold text-primary">AWS</span>
+<span class="bg-surface-container-lowest px-3 py-1 rounded-full text-[10px] font-semibold text-primary">DOCKER</span>
+<span class="bg-surface-container-lowest px-3 py-1 rounded-full text-[10px] font-semibold text-primary">K8S</span>
+</div>
+</div>
+</div>
+<!-- Milestone 4: Peak Achievement -->
+<div class="relative mb-12">
+<div class="absolute -left-[25px] top-1 w-5 h-5 rounded-full bg-surface-container-high ring-4 ring-surface"></div>
+<div class="bg-gradient-to-br from-[#006386] to-[#00bdfd] rounded-xl p-6 text-white shadow-2xl relative overflow-hidden">
+<!-- Subtle background pattern -->
+<div class="absolute top-0 right-0 p-2 opacity-20">
+<span class="material-symbols-outlined text-6xl">rocket_launch</span>
+</div>
+<span class="text-[10px] font-bold tracking-widest uppercase font-label opacity-80">Final Semester</span>
+<h3 class="font-headline font-bold text-xl mt-1 mb-2">Placement Drive</h3>
+<p class="text-sm opacity-90 leading-relaxed mb-4">On-campus recruitment and off-campus referrals for Fortune 500 roles.</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">stars</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Dream Companies Target</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Mentorship Recommendation Card -->
+<section class="mt-8 mb-12">
+<h4 class="font-headline font-bold text-on-surface mb-4 px-1">Curated Mentor Match</h4>
+<div class="surface-container-lowest rounded-xl p-4 flex gap-4 items-center shadow-md">
+<div class="relative">
+<img alt="mentor" class="w-16 h-16 rounded-xl object-cover" data-alt="Professional woman in a corporate setting, mentor figure with a confident and supportive smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCSnDxQxgnaVXi5tJs7MxzqIfz57uuO6CIn8k6ZQ528QDfBj8udwNlcQtuCOsh_khG8Hja2rKcH-VPSNJukT-DHKBd4q6jdEsku_4fq3GdSXslFjoi9uizHJshyVvfV-ygh7NnnQytSaz4RpNjdCdAOpfwELRBMhfN5vxuRHYHsoh_QIh0RuIJLTSNVJUFHDazLHkxaxXI_0ueWCs2NdI6GW_VP1dR_FmSs9Q8mEqKm6uIL07PtgktnOBnGtO8y-4lHTF_oyg5Qvc"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 w-4 h-4 rounded-full border-2 border-white"></div>
+</div>
+<div class="flex-1">
+<p class="text-xs font-bold text-primary uppercase tracking-tighter mb-0.5">Senior DevOps @ Microsoft</p>
+<h5 class="font-headline font-bold text-on-surface text-base">Sarah Jenkins</h5>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">schedule</span>
+<span class="text-[10px] text-on-surface-variant">Available Tomorrow, 4 PM</span>
+</div>
+</div>
+<button class="bg-surface-container-low text-primary p-2 rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[24px] bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg no-border shadow-[0_-8px_24px_rgba(4,50,76,0.06)] shadow-2xl">
+<div class="flex justify-around items-center px-4 py-3 pb-safe w-full">
+<a class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">event</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Events</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">OD</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">quiz</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Queries</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#e7f2ff] dark:bg-[#006386]/20 text-[#006386] dark:text-[#00bdfd] rounded-2xl px-4 py-1 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">alt_route</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Career</span>
+</a>
+</div>
+</nav>
+</body></html>

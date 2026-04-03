@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Soft professional dark theme (avoid pure black) */
+html.dark body {
+  background-color: #111827;
+  color: #e5e7eb;
+}
+
+html.dark .bg-background,
+html.dark .bg-surface {
+  background-color: #111827 !important;
+}
+
+html.dark .bg-surface-container-lowest {
+  background-color: #1f2937 !important;
+}
+
+html.dark .bg-surface-container-low {
+  background-color: #253244 !important;
+}
+
+html.dark .bg-surface-container {
+  background-color: #2a3950 !important;
+}
+
+html.dark .bg-surface-container-high,
+html.dark .bg-surface-container-highest {
+  background-color: #33455f !important;
+}
+
+html.dark .text-on-surface {
+  color: #e5e7eb !important;
+}
+
+html.dark .text-on-surface-variant,
+html.dark .text-outline,
+html.dark .text-outline-variant {
+  color: #9ca3af !important;
+}

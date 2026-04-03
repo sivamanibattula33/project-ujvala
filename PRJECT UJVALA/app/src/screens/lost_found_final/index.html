@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+    <title>Campus Connect | Lost &amp; Found</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+        body { font-family: 'Inter', sans-serif; background-color: #f1f7ff; color: #04324c; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body { min-height: max(884px, 100dvh); }
+    </style>
+</head>
+<body class="bg-surface min-h-screen pb-24 text-on-surface">
+    <!-- Top AppBar -->
+    <header class="w-full top-0 sticky z-50 bg-[#f1f7ff] dark:bg-[#1f2937] flex justify-between items-center px-6 py-4 w-full">
+        <div class="flex items-center gap-4">
+            <button class="text-[#04324c] dark:text-slate-400 hover:bg-[#e7f2ff] dark:hover:bg-slate-800 transition-colors p-2 rounded-full active:scale-95 duration-200">
+                <span class="material-symbols-outlined" data-icon="menu">menu</span>
+            </button>
+            <h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#04324c] dark:text-white">Lost &amp; Found</h1>
+        </div>
+        <div class="relative active:scale-95 duration-200">
+            <img alt="User profile photo" class="w-10 h-10 rounded-full border-2 border-primary-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqznixf2hngjxp4g78laug2UhYR8Xog0AFhaeW6ta9wjhowWK6xLH8rFl3cW37rhf7hISepb8ng9xzBicA1LyGGMvL8OsC2i6y5myiUAse8JkBx68GXe3oXiJFJhpKop8xKljNcZLvThn9si7uhFyS6d-OnAQ2TZ0zrDIM21B-Xba53W3-4QCeaGRVZlRieShbfM2ecqTXof1Vu-MnxUREzI0DbWdVOEDwjCQCLw7jWXCS5NdW7aJgs-PpNWUt78WI2VrnPEVvkJs"/>
+        </div>
+    </header>
+
+    <main class="px-6 py-4">
+        <!-- Search & Report Section -->
+        <div class="flex flex-col gap-6 mb-8">
+            <div class="relative group">
+                <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                    <span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+                </div>
+                <input class="w-full bg-surface-container-lowest border-none rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline-variant shadow-[0_8px_24px_rgba(4,50,76,0.04)] focus:ring-2 focus:ring-primary-container transition-all" placeholder="Search for lost items..." type="text"/>
+            </div>
+            <button class="w-full py-4 bg-gradient-to-r from-primary to-primary-container text-white font-headline font-bold rounded-full flex items-center justify-center gap-2 shadow-[0_8px_24px_rgba(0,189,253,0.2)] active:scale-95 transition-transform">
+                <span class="material-symbols-outlined" data-icon="add_circle" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+                Report Lost Item
+            </button>
+        </div>
+
+        <!-- Filter Chips -->
+        <div class="mb-8">
+            <div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+                <button class="px-6 py-2 bg-primary text-on-primary rounded-full font-label font-medium text-sm whitespace-nowrap shadow-md">All</button>
+                <button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label font-medium text-sm whitespace-nowrap hover:bg-surface-variant transition-colors">Electronics</button>
+                <button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label font-medium text-sm whitespace-nowrap hover:bg-surface-variant transition-colors">ID Cards</button>
+                <button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label font-medium text-sm whitespace-nowrap hover:bg-surface-variant transition-colors">Bags</button>
+                <button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label font-medium text-sm whitespace-nowrap hover:bg-surface-variant transition-colors">Others</button>
+            </div>
+        </div>
+
+        <!-- Found Items Feed -->
+        <section class="flex flex-col gap-6">
+            <h2 class="text-on-surface font-headline font-bold text-lg flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                Recent Found Items
+            </h2>
+            
+            <!-- Card 1 -->
+            <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col group">
+                <div class="relative h-48 overflow-hidden">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB22nbFWFMZgjeSf8ImmINBiw646FglgLSW77jLuTlMCObNdO2aM4K7emMIIVtu1-fw6Ccgav1uuhBABn0D1II7x9BoVM0BfJRzMDTPObYBLheFPp-5eXEYnB2HURc8iYm4rf9pOs0ZdNGBsB-vhmhYFvj1iQ-eG5x2-eBmVNjsaE-B90yqvyNe2xZKDWkirkZDwa_N8K61q3Ryr3URWiSLVMhP_OIoHWjotx_YAclqFrC8FqptntmNgBmdGDD4-UeP_E8EtwsqL4Y"/>
+                    <div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white text-[10px] font-label font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                        Electronics
+                    </div>
+                </div>
+                <div class="p-5">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-on-surface font-headline font-bold text-xl">Sony WH-1000XM4</h3>
+                        <span class="text-[11px] font-label font-medium text-outline-variant uppercase tracking-tighter bg-surface-container px-2 py-0.5 rounded">2h ago</span>
+                    </div>
+                    <p class="text-on-surface-variant font-body text-sm mb-4 leading-relaxed">Black wireless headphones found near the quiet study zone. Case was missing.</p>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="flex items-center gap-1.5 text-primary">
+                            <span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            <span class="text-xs font-label font-semibold">Central Library</span>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-outline">
+                            <span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+                            <span class="text-xs font-label font-medium">Oct 24, 2023</span>
+                        </div>
+                    </div>
+                    <button class="w-full py-3 bg-surface-container-low text-primary font-headline font-bold rounded-xl hover:bg-surface-container transition-colors active:scale-95 duration-200">
+                        Claim Item
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col group">
+                <div class="relative h-48 overflow-hidden">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp8qUHv51fYLyoAI21kLaJonzCIZ83GulbfI58vnD_y_rsgxZZQwac8bjLuqElhrIJIxg6XtqUv5MFmv1EVdowcokwf631Aqil2sCOwSwIcgNN4TNg43Bx7TqKrkKBQf2Jz-ZfPrtDexl9iEyLzxP90XUCPOBTRFsUXfTn5G4LsMd9bVH4ifBdOfvmorb0j1HJeZGRkpHxdqlJxTKBe54ZkxcVcAJ4e0zxdPpqgyrL1eEPq19NZhlbrWU4ghpgHXPTKeZd0cZaO8A"/>
+                    <div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white text-[10px] font-label font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                        Others
+                    </div>
+                </div>
+                <div class="p-5">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-on-surface font-headline font-bold text-xl">Hydro Flask Bottle</h3>
+                        <span class="text-[11px] font-label font-medium text-outline-variant uppercase tracking-tighter bg-surface-container px-2 py-0.5 rounded">5h ago</span>
+                    </div>
+                    <p class="text-on-surface-variant font-body text-sm mb-4 leading-relaxed">Navy blue 32oz bottle with some campus stickers on the side.</p>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="flex items-center gap-1.5 text-primary">
+                            <span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            <span class="text-xs font-label font-semibold">South Canteen</span>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-outline">
+                            <span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+                            <span class="text-xs font-label font-medium">Oct 24, 2023</span>
+                        </div>
+                    </div>
+                    <button class="w-full py-3 bg-surface-container-low text-primary font-headline font-bold rounded-xl hover:bg-surface-container transition-colors active:scale-95 duration-200">
+                        Claim Item
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col group">
+                <div class="relative h-48 overflow-hidden">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa-JFK0nCXOXoGwnaSM_iebw5l1AUr09EoxfS95SLWVzqgHvY3QgxYdliKPnPv_n0OU2jCduVs8emJVRmhJsBfsRTMan2masNC3yDTUnsizacrVBM04HGLNZ3eFnbxleJK6kwT-pDgcU_eKIT4PGM8ZKZANHtIMUTtgrQWBu2f7Uzv745c3GQqzILmXiSN-jukJFaWkbaD4vRZDQ5mv33k1qeItmdEKAVr-txaIOTXzWKXZD5zTjQJgeDaEBg6IYlXDpJ0jiqwse8"/>
+                    <div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white text-[10px] font-label font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                        ID Cards
+                    </div>
+                </div>
+                <div class="p-5">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-on-surface font-headline font-bold text-xl">Brown Leather Wallet</h3>
+                        <span class="text-[11px] font-label font-medium text-outline-variant uppercase tracking-tighter bg-surface-container px-2 py-0.5 rounded">Yesterday</span>
+                    </div>
+                    <p class="text-on-surface-variant font-body text-sm mb-4 leading-relaxed">Contains a student ID for 'Marcus T.' and some transit cards.</p>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="flex items-center gap-1.5 text-primary">
+                            <span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            <span class="text-xs font-label font-semibold">Engineering Block B</span>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-outline">
+                            <span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+                            <span class="text-xs font-label font-medium">Oct 23, 2023</span>
+                        </div>
+                    </div>
+                    <button class="w-full py-3 bg-surface-container-low text-primary font-headline font-bold rounded-xl hover:bg-surface-container transition-colors active:scale-95 duration-200">
+                        Claim Item
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- BottomNavBar -->
+    <nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff]/80 dark:bg-[#04324c]/90 backdrop-blur-lg shadow-[0_-8px_24px_rgba(4,50,76,0.08)] rounded-t-[24px] z-50">
+        <a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../student_dashboard_final/index.html">
+            <span class="material-symbols-outlined">home</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../academics_analytics_final/index.html">
+            <span class="material-symbols-outlined">analytics</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Academics</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../smart_attendance_final/index.html">
+            <span class="material-symbols-outlined">sensors</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Attendance</span>
+        </a>
+        <a class="flex flex-col items-center justify-center bg-[#00bdfd] text-white rounded-[16px] px-5 py-2 active:scale-90 duration-300" href="../profile_support_hub_final/index.html">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+            <span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Profile</span>
+        </a>
+    </nav>
+
+    <script type="module" src="/src/app.js"></script>
+</body>
+</html>

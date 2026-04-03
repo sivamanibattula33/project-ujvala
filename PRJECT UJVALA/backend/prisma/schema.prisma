@@ -1,0 +1,366 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================
+// Core Entites
+// ============================================
+
+model Student {
+  id             String          @id @default(uuid())
+  rollNumber     String          @unique
+  name           String
+  section        String?         // A, B, or C
+  passwordHash   String
+  biometricId    String?         // Optional bypass ID
+  profileImage   String?         // Optional profile image URL or path
+
+  // Relations
+  attendances    Attendance[]
+  academicStats  AcademicProfile? // One-to-one relation
+  codingProfile  CodingProfile?   // One-to-one relation
+  scores         Score[]
+  requests       ServiceRequest[]
+  leaveRequests  LeaveRequest[]
+  queryTickets   QueryTicket[]
+  eventRegistrations EventRegistration[]
+  hallOfFame     HallOfFame[]
+
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+}
+
+// ============================================
+// Smart Attendance Entities
+// ============================================
+
+model Attendance {
+  id         String   @id @default(uuid())
+  studentId  String
+  date       DateTime @default(now())
+  status     AttendanceStatus
+  beaconId   String?  // Track which beacon marked attendance
+  location   String?  // Beacon location/room
+
+  student    Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  beacon     Beacon?  @relation(fields: [beaconId], references: [id])
+}
+
+// ============================================
+// Beacon Management Entities
+// ============================================
+
+model Beacon {
+  id          String   @id @default(uuid())
+  uuid        String   @unique
+  name        String
+  major       Int
+  minor       Int
+  txPower     Int
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  attendances         Attendance[]
+  classroomBeacons   ClassroomBeacon[]
+}
+
+model ClassroomBeacon {
+  id        String   @id @default(uuid())
+  beaconId  String
+  subject   String
+  room      String
+  section   String
+  isActive  Boolean  @default(true)
+  startTime String   // Class start time (HH:mm)
+  endTime   String   // Class end time (HH:mm)
+  dayOfWeek String  // "Monday", "Tuesday", etc.
+  
+  beacon    Beacon   @relation(fields: [beaconId], references: [id])
+}
+
+enum AttendanceStatus {
+  PRESENT
+  ABSENT
+  ON_DUTY
+  LATENCY_EXCUSED
+}
+
+// ============================================
+// Academics & ML Entities
+// ============================================
+
+model AcademicProfile {
+  id                    String   @id @default(uuid())
+  studentId             String   @unique
+  cgpa                  Float
+  topSkill              String
+  improvementArea       String
+  placementProbability  String   // e.g. "85%"
+  recommendedCompanies  String[] // Storing arrays directly in Postgres
+
+  student               Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+model CodingProfile {
+  id              String   @id @default(uuid())
+  studentId       String   @unique
+  hackerRankUrl   String?
+  leetCodeUrl     String?
+  githubUrl       String?
+  codeChefUrl     String?
+
+  student         Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+
+model Score {
+  id        String   @id @default(uuid())
+  studentId String
+  term      String
+  subject   String
+  internal  Int
+  external  Int
+  total     Int      // Generated externally or stored
+
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+// ============================================
+// Campus Services Entities
+// ============================================
+
+model ServiceRequest {
+  id           String      @id @default(uuid())
+  studentId    String
+  type         RequestType
+  description  String
+  status       Status      @default(PENDING)
+  createdAt    DateTime    @default(now())
+
+  student      Student     @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+enum RequestType {
+  ON_DUTY
+  QUERY
+  LOST_FOUND
+}
+
+enum Status {
+  PENDING
+  APPROVED
+  DENIED
+}
+
+model Event {
+  id          String   @id @default(uuid())
+  title       String
+  date        String
+  description String?
+  type        String   @default("onCampus")
+  createdAt   DateTime @default(now())
+
+  registrations EventRegistration[]
+}
+
+model Timetable {
+  id          String   @id @default(uuid())
+  section     String   @default("A") // e.g. "A", "B", "C"
+  dayOfWeek   String   // e.g. "Monday"
+  startTime   String   // e.g. "09:00"
+  endTime     String   // e.g. "10:00"
+  subjectName String   // Kept for backward compatibility
+  subjectId   String?
+  subject     Subject? @relation(fields: [subjectId], references: [id])
+  room        String   // e.g. "Room 501" or "Lab Beta"
+  faculty     String   // Professor's Name
+}
+
+model LeaveRequest {
+  id           String      @id @default(uuid())
+  studentId    String
+  startDate    String
+  endDate      String
+  reason       String
+  status       Status      @default(PENDING)
+  createdAt    DateTime    @default(now())
+
+  student      Student     @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+model QueryTicket {
+  id           String      @id @default(uuid())
+  studentId    String
+  department   String
+  description  String
+  status       Status      @default(PENDING)
+  reply        String?     // Teacher's reply text
+  repliedAt    DateTime?   // When teacher replied
+  createdAt    DateTime    @default(now())
+
+  student      Student     @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+model EventRegistration {
+  id           String      @id @default(uuid())
+  eventId      String
+  studentId    String
+  status       Status      @default(APPROVED) // Auto RSVP normally
+  createdAt    DateTime    @default(now())
+
+  event        Event       @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  student      Student     @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+// ============================================
+// Academic Calendar Entities
+// ============================================
+
+model SemesterPhase {
+  id          Int             @id @default(autoincrement())
+  phase       String          // e.g. "Instruction", "Holiday", "Exam"
+  description String          // e.g. "I Unit of Instructions"
+  startDate   DateTime
+  endDate     DateTime
+  duration    String          // e.g. "6 Weeks"
+
+  weeks       WeekSchedule[]
+}
+
+model WeekSchedule {
+  id             Int            @id @default(autoincrement())
+  weekNumber     Int
+  startDate      DateTime
+  endDate        DateTime
+  workingDays    Int
+  remarks        String
+
+  semesterPhaseId Int?
+  semesterPhase   SemesterPhase? @relation(fields: [semesterPhaseId], references: [id])
+}
+
+// ============================================
+// Academic Syllabus & Progress
+// ============================================
+
+enum Role {
+  TEACHER
+  HOD
+  ADMIN
+}
+
+model Teacher {
+  id           String   @id @default(uuid())
+  employeeId   String   @unique
+  name         String
+  email        String?  @unique
+  passwordHash String
+  department   String
+  role         Role     @default(TEACHER)
+  
+  // Relations
+  subjects     Subject[]
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Subject {
+  id        String   @id @default(uuid())
+  code      String   @unique
+  name      String
+  type      String   // Theory, Lab, Activity
+  category  String?  // BS&H, Professional Core, etc.
+  credits   Float
+  lecture   Int      @default(0)
+  tutorial  Int      @default(0)
+  practical Int      @default(0)
+  hasLab    Boolean  @default(false)
+  labCode   String?
+  
+  // Relations
+  syllabus     Syllabus[]
+  timetable    Timetable[]
+  teachers     Teacher[]   // Many-to-many relation
+  assignments  Assignment[]
+}
+
+model Syllabus {
+  id          String   @id @default(uuid())
+  subjectId   String
+  subject     Subject  @relation(fields: [subjectId], references: [id])
+  section     String   @default("All")
+  unit        String
+  topics      String
+  status      String   @default("PENDING")
+  updatedAt   DateTime @updatedAt
+  createdAt   DateTime @default(now())
+}
+
+// ============================================
+// Assignment Management
+// ============================================
+
+model Assignment {
+  id          String   @id @default(uuid())
+  title       String
+  description String?
+  subjectId   String?
+  section     String   @default("All")
+  dueDate     DateTime
+  type        String   @default("Assignment") // Assignment, Test, Lab
+  createdBy   String   // Teacher employeeId
+  maxMarks    Int      @default(100)
+  status      String   @default("ACTIVE") // ACTIVE, COMPLETED, DRAFT
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  subject     Subject? @relation(fields: [subjectId], references: [id])
+}
+
+// ============================================
+// Teacher Notification System
+// ============================================
+
+model TeacherNotification {
+  id        String   @id @default(uuid())
+  title     String
+  message   String
+  type      String   @default("INFO") // CRITICAL, WARNING, INFO
+  isRead    Boolean  @default(false)
+  targetId  String?
+  createdAt DateTime @default(now())
+}
+
+// ============================================
+// HOD Dashboard Extensions
+// ============================================
+
+model Gallery {
+  id          String   @id @default(uuid())
+  title       String
+  description String?
+  imageUrl    String
+  date        DateTime @default(now())
+  tag         String   @default("General") // e.g., Academic, Innovation, Event
+  uploadedBy  String   // employeeId of HOD
+  views       Int      @default(0)
+  createdAt   DateTime @default(now())
+}
+
+model HallOfFame {
+  id          String   @id @default(uuid())
+  studentId   String
+  title       String   // e.g., "National Robotics Cup Winner"
+  description String
+  badge       String   @default("Excellence") // Academic, Innovation, Sports
+  awardedBy   String   // employeeId of HOD
+  awardedAt   DateTime @default(now())
+
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}

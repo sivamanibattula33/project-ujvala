@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Connect | Student Dashboard</title>
+<link rel="stylesheet" href="/src/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f7ff;
+            color: #04324c;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .cta-gradient {
+            background: linear-gradient(135deg, #006386 0%, #00bdfd 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[type='text'],input:where(:not([type])),[type='email'],[type='url'],[type='password'],[type='number'],[type='date'],[type='datetime-local'],[type='month'],[type='search'],[type='tel'],[type='time'],[type='week'],[multiple],textarea,select{-webkit-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0px;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000;}[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#2563eb}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");background-position:right 0.5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;padding-right:0.75rem;print-color-adjust:unset}[type='checkbox'],[type='radio']{-webkit-appearance:none;appearance:none;padding:0;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type='checkbox']{border-radius:0px}[type='radio']{border-radius:100%}[type='checkbox']:focus,[type='radio']:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}[type='checkbox']:checked,[type='radio']:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat}[type='checkbox']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='checkbox']:checked{-webkit-appearance:auto;appearance:auto}}[type='radio']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='radio']:checked{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:checked:hover,[type='checkbox']:checked:focus,[type='radio']:checked:hover,[type='radio']:checked:focus{border-color:transparent;background-color:currentColor}[type='checkbox']:indeterminate{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat;}@media (forced-colors: active) {[type='checkbox']:indeterminate{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:indeterminate:hover,[type='checkbox']:indeterminate:focus{border-color:transparent;background-color:currentColor}[type='file']{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type='file']:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.bottom-0{bottom:0px}.left-0{left:0px}.right-0{right:0px}.top-0{top:0px}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-4{margin-bottom:1rem}.ml-1{margin-left:0.25rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.mt-auto{margin-top:auto}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.h-10{height:2.5rem}.h-12{height:3rem}.h-2{height:0.5rem}.h-3{height:0.75rem}.h-full{height:100%}.min-h-\[280px\]{min-height:280px}.min-h-\[884px\]{min-height:884px}.w-10{width:2.5rem}.w-12{width:3rem}.w-3{width:0.75rem}.w-4{width:1rem}.w-full{width:100%}.max-w-5xl{max-width:64rem}.shrink-0{flex-shrink:0}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-\[16px\]{border-radius:16px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:1.5rem}.rounded-t-\[24px\]{border-top-left-radius:24px;border-top-right-radius:24px}.border{border-width:1px}.border-t{border-top-width:1px}.border-surface-container-low{--tw-border-opacity:1;border-color:rgb(231 242 255 / var(--tw-border-opacity, 1))}.border-surface-variant\/30{border-color:rgb(192 225 255 / 0.3)}.bg-\[\#00bdfd\]{--tw-bg-opacity:1;background-color:rgb(0 189 253 / var(--tw-bg-opacity, 1))}.bg-\[\#f1f7ff\]\/80{background-color:rgb(241 247 255 / 0.8)}.bg-\[\#ffffff\]\/80{background-color:rgb(255 255 255 / 0.8)}.bg-background{--tw-bg-opacity:1;background-color:rgb(241 247 255 / var(--tw-bg-opacity, 1))}.bg-on-surface{--tw-bg-opacity:1;background-color:rgb(4 50 76 / var(--tw-bg-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(0 99 134 / var(--tw-bg-opacity, 1))}.bg-primary-container{--tw-bg-opacity:1;background-color:rgb(0 189 253 / var(--tw-bg-opacity, 1))}.bg-primary-container\/10{background-color:rgb(0 189 253 / 0.1)}.bg-secondary-container{--tw-bg-opacity:1;background-color:rgb(203 206 255 / var(--tw-bg-opacity, 1))}.bg-surface-container{--tw-bg-opacity:1;background-color:rgb(214 235 255 / var(--tw-bg-opacity, 1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(231 242 255 / var(--tw-bg-opacity, 1))}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-tertiary-container{--tw-bg-opacity:1;background-color:rgb(222 245 248 / var(--tw-bg-opacity, 1))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-on-surface{--tw-gradient-from:#04324c var(--tw-gradient-from-position);--tw-gradient-to:rgb(4 50 76 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-on-surface\/40{--tw-gradient-to:rgb(4 50 76 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(4 50 76 / 0.4) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-2{padding:0.5rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-24{padding-bottom:6rem}.pb-6{padding-bottom:1.5rem}.pt-24{padding-top:6rem}.pt-3{padding-top:0.75rem}.text-right{text-align:right}.font-\[\'Inter\'\]{font-family:'Inter'}.font-\[\'Plus_Jakarta_Sans\'\]{font-family:'Plus Jakarta Sans'}.font-body{font-family:Inter}.font-headline{font-family:Plus Jakarta Sans}.font-label{font-family:Inter}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-8xl{font-size:6rem;line-height:1}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#006386\]{--tw-text-opacity:1;color:rgb(0 99 134 / var(--tw-text-opacity, 1))}.text-\[\#04324c\]{--tw-text-opacity:1;color:rgb(4 50 76 / var(--tw-text-opacity, 1))}.text-\[\#04324c\]\/50{color:rgb(4 50 76 / 0.5)}.text-on-primary-container{--tw-text-opacity:1;color:rgb(0 53 73 / var(--tw-text-opacity, 1))}.text-on-secondary-container{--tw-text-opacity:1;color:rgb(52 61 150 / var(--tw-text-opacity, 1))}.text-on-surface{--tw-text-opacity:1;color:rgb(4 50 76 / var(--tw-text-opacity, 1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(59 95 124 / var(--tw-text-opacity, 1))}.text-outline{--tw-text-opacity:1;color:rgb(87 123 152 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(0 99 134 / var(--tw-text-opacity, 1))}.text-secondary{--tw-text-opacity:1;color:rgb(73 83 172 / var(--tw-text-opacity, 1))}.text-surface-variant{--tw-text-opacity:1;color:rgb(192 225 255 / var(--tw-text-opacity, 1))}.text-tertiary{--tw-text-opacity:1;color:rgb(74 95 98 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-10{opacity:0.1}.opacity-40{opacity:0.4}.opacity-75{opacity:0.75}.shadow-\[0_-8px_24px_rgba\(4\2c 50\2c 76\2c 0\.08\)\]{--tw-shadow:0 -8px 24px rgba(4,50,76,0.08);--tw-shadow-colored:0 -8px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_4px_12px_rgba\(4\2c 50\2c 76\2c 0\.04\)\]{--tw-shadow:0 4px 12px rgba(4,50,76,0.04);--tw-shadow-colored:0 4px 12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_8px_24px_rgba\(4\2c 50\2c 76\2c 0\.06\)\]{--tw-shadow:0 8px 24px rgba(4,50,76,0.06);--tw-shadow-colored:0 8px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-primary\/20{--tw-shadow-color:rgb(0 99 134 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-primary-container\/20{--tw-ring-color:rgb(0 189 253 / 0.2)}.backdrop-blur-lg{--tw-backdrop-blur:blur(16px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:translate-y-\[-4px\]:hover{--tw-translate-y:-4px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-\[\#e7f2ff\]:hover{--tw-bg-opacity:1;background-color:rgb(231 242 255 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(4 50 76 / var(--tw-text-opacity, 1))}.active\:scale-90:active{--tw-scale-x:.9;--tw-scale-y:.9;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:rotate-12{--tw-rotate:12deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.dark\:bg-\[\#04324c\]\/80:is(.dark *){background-color:rgb(4 50 76 / 0.8)}.dark\:bg-\[\#04324c\]\/90:is(.dark *){background-color:rgb(4 50 76 / 0.9)}.dark\:text-\[\#f1f7ff\]:is(.dark *){--tw-text-opacity:1;color:rgb(241 247 255 / var(--tw-text-opacity, 1))}.dark\:text-\[\#f1f7ff\]\/50:is(.dark *){color:rgb(241 247 255 / 0.5)}@media (min-width: 768px){.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}}</style>
+<style>
+    /* Override: Tailwind preflight sets vertical-align:middle on display:block elements.
+       This is invalid CSS (vertical-align is ignored on block elements). Override it here. */
+    audio, canvas, embed, iframe, img, object, svg, video {
+        vertical-align: unset;
+    }
+    /* Ensure standard appearance property is declared for cross-browser compatibility */
+    button, input:where([type=button]), input:where([type=reset]), input:where([type=submit]) {
+        -webkit-appearance: button;
+        appearance: button;
+    }
+</style></head>
+<body class="bg-background min-h-[884px] pb-24" data-mode="connect" data-stitch-vh="min-h-[884px]===min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f1f7ff]/80 dark:bg-[#04324c]/80 backdrop-blur-md shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden ring-2 ring-primary-container/20">
+<img id="hub-profile-avatar-small" alt="Student Profile Photo" class="w-full h-full object-cover" data-alt="Close-up portrait of a young male university student with a friendly expression in a modern sunlit campus setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChSI8SOd9rLGv0zhyoNY4rnV7LOb7-kRR6RU4sMCUk0TyBjGDt1FtFgRM6S9X2scYLYrhnq34dJw05HtgTGrP_JNSWqA1ZHuOrFq4GgYobLxdi9rqEMB7XgJuVv7UptrVGc9thYJmSaY79eCc8GXIFiBKowuBZQPzkv1pHzLfhparh4dqv2-yjfX2vg8-Ukyr9KElPNXHnQlqhJueXMHZv0EYyk0Sk01930uMMdTd2LpNpgSFwOlxNS-GipkL5bqq63fJQl_xGY"/>
+</div>
+<span class="text-[#04324c] dark:text-[#f1f7ff] font-extrabold font-['Plus_Jakarta_Sans'] text-2xl tracking-tight">Campus Connect</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-[#006386] hover:bg-[#e7f2ff] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto space-y-8">
+<!-- Welcome Section -->
+<section class="mt-4">
+<h1 id="dashboard-greeting" class="font-headline font-extrabold text-4xl text-on-surface tracking-tight">Welcome, Student</h1>
+<p id="dashboard-date" class="font-body text-on-surface-variant mt-1 text-lg">Loading date...</p>
+</section>
+<!-- Bento Grid Stats -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+<!-- Attendance Card -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col justify-between group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="flex justify-between items-start">
+<span class="font-label text-xs font-bold uppercase tracking-wider text-outline">Attendance</span>
+<span class="material-symbols-outlined text-primary" data-icon="analytics">analytics</span>
+</div>
+<div class="mt-8">
+<div class="flex items-baseline gap-1">
+<span id="dash-attendance-val" class="text-5xl font-headline font-bold text-on-surface">--</span>
+<span class="text-xl font-headline font-semibold text-primary">%</span>
+</div>
+<div class="w-full h-2 bg-surface-container-low rounded-full mt-4 overflow-hidden">
+<div id="dash-attendance-bar" class="h-full cta-gradient rounded-full" style="width: 0%"></div>
+</div>
+</div>
+</div>
+<!-- Upcoming Class Card -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col justify-between group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="flex justify-between items-start">
+<span class="font-label text-xs font-bold uppercase tracking-wider text-outline">Upcoming Class</span>
+<span class="material-symbols-outlined text-secondary" data-icon="schedule">schedule</span>
+</div>
+<div class="mt-6">
+<h3 id="dash-class-name" class="font-headline font-bold text-xl text-on-surface leading-tight">Loading...</h3>
+<div class="flex items-center gap-2 mt-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+<span id="dash-class-room" class="text-sm font-medium">Wait...</span>
+</div>
+<div id="dash-class-time" class="mt-4 inline-flex items-center px-3 py-1 bg-secondary-container rounded-lg text-on-secondary-container text-xs font-bold">
+                        --:--
+                    </div>
+</div>
+</div>
+<!-- Gamified Momentum Tracker -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col group hover:translate-y-[-4px] transition-transform duration-300 relative overflow-hidden">
+<div class="absolute -right-6 -top-6 w-32 h-32 bg-orange-500/10 rounded-full blur-[32px] group-hover:bg-orange-500/20 transition-all duration-700"></div>
+<div class="flex justify-between items-start mb-2 relative z-10">
+<span class="font-label text-xs font-bold uppercase tracking-wider text-outline">Weekly Momentum</span>
+<div class="bg-orange-100 text-orange-600 rounded-full p-2 flex items-center justify-center animate-pulse shadow-sm shadow-orange-500/20">
+<span class="material-symbols-outlined text-xl" data-icon="local_fire_department">local_fire_department</span>
+</div>
+</div>
+<div class="flex items-end gap-1 mb-6 relative z-10">
+<span id="dash-streak-days" class="text-5xl font-headline font-extrabold text-[#04324c] dark:text-[#f1f7ff]">--</span>
+<span id="dash-streak-status" class="text-sm font-bold text-orange-500 uppercase tracking-widest mb-1 ml-1 scale-100 transition-transform">On Fire!</span>
+</div>
+<div class="mt-auto space-y-3 relative z-10">
+<p class="text-xs font-medium text-on-surface-variant flex justify-between">
+<span>Last 7 Days</span>
+<span id="dash-streak-pace" class="text-primary font-bold">Great Pace</span>
+</p>
+<div id="dash-streak-nodes" class="flex justify-between items-center w-full">
+<!-- JS Will Inject 7 Nodes Here -->
+<div class="w-full h-8 flex items-center justify-center text-xs text-outline font-medium animate-pulse">Loading tracker...</div>
+</div>
+<div id="dash-reward-cards" class="grid grid-cols-2 gap-2 pt-2">
+<div class="bg-surface-container-low rounded-lg p-2 text-center text-[10px] text-on-surface-variant">Loading rewards...</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Dynamic Streak Leaderboard -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="flex justify-between items-start mb-4">
+<span class="font-label text-xs font-bold uppercase tracking-wider text-outline">Top Competitors</span>
+<span class="material-symbols-outlined text-primary" data-icon="leaderboard">leaderboard</span>
+</div>
+<div class="space-y-3 mb-4" id="dash-leaderboard-list">
+<div class="text-xs text-on-surface-variant text-center animate-pulse">Loading Leaderboard...</div>
+</div>
+<div class="mt-auto pt-3 border-t border-surface-container-low">
+<div class="bg-primary-container/10 rounded-lg p-2 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-primary uppercase">Your Status</span>
+<span class="text-xs font-bold text-on-surface" id="dash-leaderboard-rank">Rank #--</span>
+</div>
+<div class="text-right">
+<span class="text-lg font-headline font-bold text-primary" id="dash-leaderboard-personal-days">--</span>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase ml-1">Days</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Smart Attendance Status (Stratum Component) -->
+<section class="bg-surface-container-low rounded-xl p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-8xl" data-icon="sensors">sensors</span>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="space-y-2">
+<div class="flex items-center gap-3">
+<div class="flex h-3 w-3 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</div>
+<h2 class="font-headline font-bold text-2xl text-on-surface">Smart Attendance</h2>
+</div>
+<p class="text-on-surface-variant font-medium">Looking for Connectivity...</p>
+</div>
+<button class="cta-gradient text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-primary/20 active:scale-95 transition-all flex items-center gap-2 group" onclick="window.location.href='../smart_attendance_final/index.html'">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform" data-icon="bluetooth_searching">bluetooth_searching</span>
+                    Scan Now
+                </button>
+</div>
+</section>
+<!-- Tomorrow Preparation -->
+<section class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_rgba(4,50,76,0.04)]">
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-headline font-bold text-lg text-on-surface">Tomorrow Preparation</h3>
+<span id="dash-nextday-title" class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Loading...</span>
+</div>
+<div id="dash-nextday-prep" class="space-y-2">
+<div class="text-xs text-on-surface-variant">Checking next-day timetable...</div>
+</div>
+</section>
+<!-- Updates & Events (Asymmetric Layout) -->
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+<div class="lg:col-span-3 space-y-6">
+<h2 class="font-headline font-bold text-2xl text-on-surface px-2">Recent Updates</h2>
+<div id="dash-recent-updates" class="space-y-4">
+<!-- Update Item 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex gap-5 hover:bg-white transition-all shadow-[0_4px_12px_rgba(4,50,76,0.04)]">
+<div class="w-12 h-12 shrink-0 bg-tertiary-container rounded-lg flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">OD Approved</h4>
+<p class="text-sm text-on-surface-variant mt-1">Your On-Duty request for the "Tech Fest 2024" has been successfully approved by the HOD.</p>
+<span class="text-[10px] font-bold text-outline uppercase mt-3 block tracking-widest">2 Hours Ago</span>
+</div>
+</div>
+<!-- Update Item 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex gap-5 hover:bg-white transition-all shadow-[0_4px_12px_rgba(4,50,76,0.04)]">
+<div class="w-12 h-12 shrink-0 bg-primary-container/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="campaign">campaign</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Campus Event</h4>
+<p class="text-sm text-on-surface-variant mt-1">Inter-college Hackathon registrations are now open. Team size: 2-4 members.</p>
+<span class="text-[10px] font-bold text-outline uppercase mt-3 block tracking-widest">Yesterday</span>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2">
+<div class="bg-on-surface rounded-xl p-6 text-white h-full relative overflow-hidden flex flex-col justify-end min-h-[280px]">
+<div class="absolute inset-0 opacity-40">
+<img alt="Campus Library" class="w-full h-full object-cover" data-alt="Modern university library interior with large windows and students studying at night under warm aesthetic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYF2mAsRpv99xce9VTA0PSUW5nF6rJj_mWysM-GcRZbblLYOj9ue6Io_16ism1fGhMwe9zN8siVb31qZK104yCvztvHeayCaMbfpNATywn65cRNP5_D78BcOwCPpHuZoE9M0yfySJDFiHdz7loBck3X8ElkFVbibq0L17FdWoCSL06wMK1-PdCbBXMC3U369cKMAWJK49c29qDjG88G97P8EL3t5YEGmFv0QtLCy8yHSM1HrgmTLVx6FWrHhdQ4Z7fM85KVKbOFtQ"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface via-on-surface/40 to-transparent"></div>
+<div class="relative z-10">
+<span class="bg-primary-container text-on-primary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Premium Resource</span>
+<h3 class="font-headline font-bold text-2xl mt-3">Digital Library Access</h3>
+<p class="text-surface-variant text-sm mt-2 leading-relaxed">Access 50,000+ journals and research papers through your student portal.</p>
+<button class="mt-6 w-full py-3 border border-surface-variant/30 rounded-full font-bold text-sm hover:bg-white hover:text-on-surface transition-colors">
+                            Launch Explorer
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff]/80 dark:bg-[#04324c]/90 backdrop-blur-lg rounded-t-[24px] z-50 shadow-[0_-8px_24px_rgba(4,50,76,0.08)]">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#00bdfd] text-white rounded-[16px] px-5 py-2 active:scale-90 duration-300" href="../student_dashboard_final/index.html">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Home</span>
+</a>
+<!-- Academics -->
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] transition-all active:scale-90 duration-300" href="../academics_analytics_final/index.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Academics</span>
+</a>
+<!-- Attendance -->
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] transition-all active:scale-90 duration-300" href="../smart_attendance_final/index.html">
+<span class="material-symbols-outlined" data-icon="sensors">sensors</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Attendance</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] transition-all active:scale-90 duration-300" href="../profile_support_hub_final/index.html">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+<script type="module" src="/src/app.js"></script>
+</body></html>

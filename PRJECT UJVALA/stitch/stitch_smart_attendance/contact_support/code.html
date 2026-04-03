@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Support | Campus Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#c0e1ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "tertiary-container": "#def5f8",
+              "on-tertiary": "#e0f7fa",
+              "on-tertiary-fixed-variant": "#53686b",
+              "surface-container-low": "#e7f2ff",
+              "on-error-container": "#570008",
+              "primary-fixed": "#00bdfd",
+              "error": "#b31b25",
+              "background": "#f1f7ff",
+              "inverse-surface": "#00101c",
+              "on-primary-container": "#003549",
+              "surface-variant": "#c0e1ff",
+              "tertiary-fixed": "#def5f8",
+              "secondary-dim": "#3d469f",
+              "error-dim": "#9f0519",
+              "tertiary-fixed-dim": "#d0e7ea",
+              "outline-variant": "#8db1d1",
+              "on-primary": "#e7f5ff",
+              "inverse-on-surface": "#7da1c0",
+              "secondary-container": "#cbceff",
+              "surface": "#f1f7ff",
+              "primary-container": "#00bdfd",
+              "surface-tint": "#006386",
+              "on-surface-variant": "#3b5f7c",
+              "tertiary": "#4a5f62",
+              "primary-dim": "#005675",
+              "inverse-primary": "#00bdfd",
+              "surface-dim": "#afd9ff",
+              "error-container": "#fb5151",
+              "secondary": "#4953ac",
+              "on-primary-fixed": "#001a27",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#cbe6ff",
+              "secondary-fixed": "#cbceff",
+              "secondary-fixed-dim": "#babfff",
+              "primary": "#006386",
+              "on-surface": "#04324c",
+              "surface-container": "#d6ebff",
+              "on-tertiary-container": "#495e60",
+              "surface-bright": "#f1f7ff",
+              "outline": "#577b98",
+              "on-secondary-fixed": "#1f2882",
+              "on-error": "#ffefee",
+              "on-tertiary-fixed": "#374b4e",
+              "tertiary-dim": "#3e5356",
+              "on-background": "#04324c",
+              "primary-fixed-dim": "#00afea",
+              "on-primary-fixed-variant": "#003e56",
+              "on-secondary-container": "#343d96",
+              "on-secondary": "#f3f1ff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f1f7ff] dark:bg-slate-950 backdrop-blur-xl bg-opacity-80 flex items-center justify-between px-6 h-16 w-full no-border bg-gradient-to-b from-[#f1f7ff] to-transparent">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border-2 border-primary-container">
+<img alt="Student profile" class="w-full h-full object-cover" data-alt="close-up portrait of a friendly smiling college student in a sunlit university courtyard background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-R8Ralo732vkULfTo8ebZ3dFZUI6-WBL6X-WhB8nf1kv9_zdXhJdW40mdhDx_yx-mQccNNdMrBkmreJdafCO6fA_yMtmfmTfLBjmIX_zuY0iQ5n224D24UQ7kOjeFgniEvPRf2fCWiHpDUczJWOQPf6b-K8CHnhLqvf1LURIJiawYeK-N61OaXwnhjDCchQ0-YiakUasPC04xedG7DmDabEtfOXrkgfQcGQ07bOON-DrYVhe2V7U0dKrGVk8lmmvrIc4eCmfuGzY"/>
+</div>
+<h1 class="font-headline font-extrabold text-xl text-[#006386] dark:text-[#00bdfd] tracking-tighter">Campus Curator</h1>
+</div>
+<button class="text-[#006386] dark:text-[#00bdfd] active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Hero Section -->
+<section class="space-y-2">
+<h2 class="font-headline text-4xl font-extrabold tracking-tight text-on-surface">How can we help?</h2>
+<p class="text-on-surface-variant leading-relaxed">Our support team is online and ready to assist you with any campus-related queries.</p>
+</section>
+<!-- Primary Support Channels (Bento Grid) -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Start Live Chat (Featured) -->
+<div class="md:col-span-2 group relative overflow-hidden bg-gradient-to-br from-primary to-primary-dim p-6 rounded-xl text-white shadow-xl active:scale-95 transition-all cursor-pointer">
+<div class="relative z-10 flex justify-between items-center">
+<div class="space-y-1">
+<span class="bg-white/20 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">Live Now</span>
+<h3 class="font-headline text-2xl font-bold">Start a Live Chat</h3>
+<p class="text-on-primary opacity-90 text-sm">Typical response time: &lt; 2 mins</p>
+</div>
+<div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center backdrop-blur-md">
+<span class="material-symbols-outlined text-4xl" data-icon="forum">forum</span>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-4 -right-4 w-32 h-32 bg-primary-container/20 rounded-full blur-3xl"></div>
+</div>
+<!-- Call Support -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-transparent hover:border-outline-variant/30 transition-all active:scale-95 cursor-pointer flex flex-col items-start gap-4 shadow-[0_8px_24px_rgba(4,50,76,0.06)]">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="call">call</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg text-on-surface">Call Support</h4>
+<p class="text-on-surface-variant text-sm">Mon-Fri, 8am - 6pm</p>
+</div>
+</div>
+<!-- Email Support -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-transparent hover:border-outline-variant/30 transition-all active:scale-95 cursor-pointer flex flex-col items-start gap-4 shadow-[0_8px_24px_rgba(4,50,76,0.06)]">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="mail">mail</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg text-on-surface">Email Us</h4>
+<p class="text-on-surface-variant text-sm">Response within 24h</p>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="font-headline text-xl font-bold text-on-surface">Common Questions</h3>
+<span class="text-primary text-sm font-semibold cursor-pointer">View All FAQ</span>
+</div>
+<div class="space-y-3">
+<!-- FAQ Item 1 -->
+<div class="bg-surface-container-low p-5 rounded-xl transition-all">
+<div class="flex justify-between items-center cursor-pointer">
+<span class="font-semibold text-on-surface">How do I reset my student portal password?</span>
+<span class="material-symbols-outlined text-primary" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- FAQ Item 2 (Expanded State Visualization) -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_4px_12px_rgba(4,50,76,0.04)] border border-primary-container/20">
+<div class="flex justify-between items-center mb-4 cursor-pointer">
+<span class="font-bold text-primary">Where can I find my course schedule?</span>
+<span class="material-symbols-outlined text-primary rotate-180" data-icon="expand_less">expand_less</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                        You can access your personalized course schedule by navigating to the "Home" tab and clicking on the "My Calendar" card. Schedules are updated in real-time if classroom changes occur.
+                    </p>
+</div>
+<!-- FAQ Item 3 -->
+<div class="bg-surface-container-low p-5 rounded-xl transition-all">
+<div class="flex justify-between items-center cursor-pointer">
+<span class="font-semibold text-on-surface">Application for Leave (OD) process?</span>
+<span class="material-symbols-outlined text-primary" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="bg-surface-container-low p-5 rounded-xl transition-all">
+<div class="flex justify-between items-center cursor-pointer">
+<span class="font-semibold text-on-surface">Lost and Found department location?</span>
+<span class="material-symbols-outlined text-primary" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Feedback Card -->
+<section class="bg-tertiary-container/40 p-6 rounded-2xl border border-tertiary-fixed-dim/30 flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-tertiary shadow-sm">
+<span class="material-symbols-outlined" data-icon="rate_review">rate_review</span>
+</div>
+<div class="flex-1">
+<h4 class="font-headline font-bold text-on-tertiary-container">Rate our support</h4>
+<p class="text-xs text-on-tertiary-container opacity-80">Help us improve the curator experience.</p>
+</div>
+<button class="bg-white text-on-tertiary-container px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">Rate</button>
+</section>
+</main>
+<!-- BottomNavBar (Queries Active) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[24px] bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg flex justify-around items-center px-4 py-3 pb-safe w-full no-border shadow-[0_-8px_24px_rgba(4,50,76,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Events</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">OD</span>
+</div>
+<!-- ACTIVE TAB: Queries -->
+<div class="flex flex-col items-center justify-center bg-[#e7f2ff] dark:bg-[#006386]/20 text-[#006386] dark:text-[#00bdfd] rounded-2xl px-4 py-1 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="quiz" style="font-variation-settings: 'FILL' 1;">quiz</span>
+<span class="font-['Inter'] text-[10px] font-bold tracking-wide uppercase mt-1">Queries</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="alt_route">alt_route</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Career</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="stylesheet" href="/src/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f1f7ff]/80 dark:bg-[#04324c]/80 backdrop-blur-md shadow-[0_8px_24px_rgba(4,50,76,0.06)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<img id="hub-profile-avatar-small" class="w-10 h-10 rounded-full object-cover border-2 border-primary-container" data-alt="Close-up portrait of a confident male student with a friendly expression in a modern campus setting, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU4ygI4CLbSP7dpFrg4LSa-NpaP6d9q9waFoG-1W8Le9AIlfyZSP8Gm4B4WtBo_fpH2RyakDDeIYSTj-WqzRdz1tnjD0NzSXcgVwjkN2WGWARwdZrY56NuoN0SMSsPlEioX5UxeOgq8s9JpdzP402PAFF3PelSlZLc8gxas17vwOX7U-OYofOTFT_2RwnLKOYgWJnBGCvVAh7vHV2dAujX78gjkrbk4GU1rYYJlUJ-ND36Mhsiw7El7FNeC1fKLE1AudrVpe9zkbs"/>
+<h1 class="font-headline font-bold text-2xl tracking-tight text-[#006386] dark:text-[#00bdfd]">Campus Connect</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-[#e7f2ff] transition-colors text-[#04324c]/60">notifications</button>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-4xl mx-auto space-y-8">
+<!-- Profile Hero Section -->
+<section class="bg-surface-container-lowest rounded-xl p-8 flex flex-col md:flex-row items-center gap-8 shadow-[0_8px_24px_rgba(4,50,76,0.04)] overflow-hidden relative">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/10 rounded-full -mr-16 -mt-16 blur-3xl"></div>
+<div class="relative">
+<img id="hub-profile-avatar-large" class="w-32 h-32 rounded-xl object-cover shadow-lg border-4 border-surface-container-low" data-alt="Professional studio portrait of a young man with a slight smile, clean background, high-end photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXCRe58CoO0wY6GDdESwEErMR0PLdspD_eMDc75hTlnO1bCzyorS1pQ4KAZVqyUn1Lj4MSQOyhF4EUiUCWyTXWTlaRHRIUduuuYc34sm4BtEinYUyfskvS5PfspqdasdSX_lmJpAnGi76sYHmA_f_ksiPy97TCEQEeEuF32sQtqvVq7-c0AhYGaLYhqIjGd9T5iVCl9EnhcFi8PBxXqZ0-HDgE0gbxFERsBtEo3DzqgrJWhj1IiTgNffH7xZ9FV1k4sKx8ilcLUZ1h4"/>
+<div class="absolute -bottom-2 -right-2 bg-primary-container text-white p-1.5 rounded-lg flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex-1 text-center md:text-left">
+<p class="font-label text-xs font-bold uppercase tracking-wider text-primary mb-1">Student Profile</p>
+<h2 id="hub-student-name" class="font-headline text-3xl font-extrabold text-on-surface mb-2">Alex Harrison</h2>
+<div class="flex flex-wrap justify-center md:justify-start gap-4">
+<div class="bg-surface-container-low px-4 py-2 rounded-lg">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Roll Number</p>
+<p id="hub-student-roll" class="font-bold text-on-surface">CS2024-0892</p>
+</div>
+<div class="bg-surface-container-low px-4 py-2 rounded-lg">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Department</p>
+<p class="font-bold text-on-surface">Computer Science &amp; Eng.</p>
+</div>
+<div class="bg-surface-container-low px-4 py-2 rounded-lg">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Semester</p>
+<p class="font-bold text-on-surface">IV Semester</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Links Bento -->
+<section class="flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-4">
+<a href="../apply_for_od_final/index.html" class="min-w-[100px] snap-center bg-surface-container-low p-4 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-surface-container-highest transition-all group active:scale-95">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">assignment_ind</span>
+</div>
+<span class="font-label text-[11px] text-center font-bold uppercase tracking-wide text-on-surface-variant">Apply OD</span>
+</a>
+<a href="../raise_a_query_final/index.html" class="min-w-[100px] snap-center bg-surface-container-low p-4 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-surface-container-highest transition-all group active:scale-95">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">contact_support</span>
+</div>
+<span class="font-label text-[11px] text-center font-bold uppercase tracking-wide text-on-surface-variant">Query</span>
+</a>
+<a href="../career_roadmap_final/index.html" class="min-w-[100px] snap-center bg-surface-container-low p-4 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-surface-container-highest transition-all group active:scale-95">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">map</span>
+</div>
+<span class="font-label text-[11px] text-center font-bold uppercase tracking-wide text-on-surface-variant">Roadmap</span>
+</a>
+<a href="../campus_events_final/index.html" class="min-w-[100px] snap-center bg-surface-container-low p-4 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-surface-container-highest transition-all group active:scale-95">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">celebration</span>
+</div>
+<span class="font-label text-[11px] text-center font-bold uppercase tracking-wide text-on-surface-variant">Events</span>
+</a>
+<a href="../lost_found_final/index.html" class="min-w-[100px] snap-center bg-surface-container-low p-4 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-surface-container-highest transition-all group active:scale-95 shadow-[0_4px_12px_rgba(0,189,253,0.1)] border border-primary/10">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white group-hover:scale-110 transition-transform shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">find_in_page</span>
+</div>
+<span class="font-label text-[11px] text-center font-bold uppercase tracking-wide text-primary">Lost & Found</span>
+</a>
+</section>
+<!-- Main Services & Settings -->
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Service Catalog & Active Queries -->
+<div class="md:col-span-2 space-y-8">
+<!-- Academic Services -->
+<div class="space-y-6">
+<h3 class="font-headline text-xl font-bold px-1">Academic Services</h3>
+<div class="space-y-4">
+<div class="group flex items-center gap-4 p-4 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">description</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface">Academic Transcripts</h4>
+<p class="text-sm text-on-surface-variant">Request official grade sheets</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+<div class="group flex items-center gap-4 p-4 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface">Fee Management</h4>
+<p class="text-sm text-on-surface-variant">Pay semester dues and view history</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+<div class="group flex items-center gap-4 p-4 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">hotel</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface">Hostel Services</h4>
+<p class="text-sm text-on-surface-variant">Gate pass and room maintenance</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Active Queries Section -->
+<div class="space-y-6">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-headline text-xl font-bold">Active Queries</h3>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">02 Open Tickets</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_rgba(4,50,76,0.04)] border border-surface-container-low">
+<div class="space-y-4 mb-6">
+<div class="flex items-start gap-4 p-3 rounded-lg hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="mt-1 w-2 h-2 rounded-full bg-primary shrink-0"></div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-sm text-on-surface">Correction in Semester III Grade Sheet</h4>
+<span class="text-[10px] text-on-surface-variant">2 days ago</span>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-1">Applied for name correction in father's initials as per records.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-3 rounded-lg hover:bg-surface-container-low transition-colors cursor-pointer group border-t border-surface-container-low pt-4">
+<div class="mt-1 w-2 h-2 rounded-full bg-primary shrink-0"></div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-sm text-on-surface">Hostel Wi-Fi Connectivity Issue</h4>
+<span class="text-[10px] text-on-surface-variant">5 hours ago</span>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-1">Frequent disconnects in Block B, Room 402 during peak hours.</p>
+</div>
+</div>
+</div>
+<a id="raise-query-link" data-modal-nav="query" href="../raise_a_query_final/index.html" class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-white font-bold hover:bg-primary-dim transition-all active:scale-95 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-xl">add_circle</span>
+                        Raise New Query
+                    </a>
+</div>
+</div>
+</div>
+<!-- Settings Sidebar -->
+<div class="space-y-6">
+<h3 class="font-headline text-xl font-bold px-1">Preferences</h3>
+<div class="bg-surface-container-lowest rounded-xl p-6 space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">dark_mode</span>
+<span class="font-medium">Dark Mode</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input id="theme-toggle" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">notifications_active</span>
+<span class="font-medium">Notifications</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="pt-4 border-t border-surface-container-low">
+<a id="logout-btn" class="w-full cursor-pointer flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-error/10 text-error font-bold hover:bg-error/20 transition-all active:scale-95">
+<span class="material-symbols-outlined">logout</span>
+                        Logout
+                    </a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff]/80 dark:bg-[#04324c]/90 backdrop-blur-lg shadow-[0_-8px_24px_rgba(4,50,76,0.08)] rounded-t-[24px] z-50">
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../student_dashboard_final/index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../academics_analytics_final/index.html">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Academics</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#04324c]/50 dark:text-[#f1f7ff]/50 px-5 py-2 hover:bg-[#e7f2ff] dark:hover:bg-[#006386] transition-all rounded-[16px]" href="../smart_attendance_final/index.html">
+<span class="material-symbols-outlined">sensors</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Attendance</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#00bdfd] text-white rounded-[16px] px-5 py-2 active:scale-90 duration-300" href="../profile_support_hub_final/index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+<script type="module" src="/src/app.js"></script>
+</body></html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f7ff;
+        }
+        .headline-font {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#afd9ff",
+              "primary-fixed": "#00bdfd",
+              "outline": "#577b98",
+              "on-primary-fixed": "#001a27",
+              "surface-container-low": "#e7f2ff",
+              "surface-container": "#d6ebff",
+              "secondary-fixed-dim": "#babfff",
+              "error": "#b31b25",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#495e60",
+              "on-tertiary": "#e0f7fa",
+              "tertiary-dim": "#3e5356",
+              "surface-container-high": "#cbe6ff",
+              "surface-variant": "#c0e1ff",
+              "outline-variant": "#8db1d1",
+              "error-dim": "#9f0519",
+              "on-tertiary-fixed-variant": "#53686b",
+              "on-secondary-fixed": "#1f2882",
+              "on-primary-container": "#003549",
+              "secondary": "#4953ac",
+              "tertiary-fixed": "#def5f8",
+              "on-secondary-container": "#343d96",
+              "surface-tint": "#006386",
+              "secondary-dim": "#3d469f",
+              "secondary-container": "#cbceff",
+              "tertiary-fixed-dim": "#d0e7ea",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#fb5151",
+              "surface-container-highest": "#c0e1ff",
+              "on-surface": "#04324c",
+              "inverse-surface": "#00101c",
+              "primary-container": "#00bdfd",
+              "on-background": "#04324c",
+              "inverse-on-surface": "#7da1c0",
+              "surface-bright": "#f1f7ff",
+              "secondary-fixed": "#cbceff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "surface": "#f1f7ff",
+              "primary-fixed-dim": "#00afea",
+              "on-primary": "#e7f5ff",
+              "on-tertiary-fixed": "#374b4e",
+              "background": "#f1f7ff",
+              "tertiary": "#4a5f62",
+              "primary": "#006386",
+              "primary-dim": "#005675",
+              "on-error": "#ffefee",
+              "on-surface-variant": "#3b5f7c",
+              "on-primary-fixed-variant": "#003e56",
+              "inverse-primary": "#00bdfd",
+              "tertiary-container": "#def5f8",
+              "on-error-container": "#570008"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#f1f7ff] dark:bg-slate-950 flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden">
+<img alt="Student profile photo" class="w-full h-full object-cover" data-alt="portrait of a confident smiling university student in a modern casual outfit with soft campus lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC85giJfM9mU6Gw1Vx4KW60gmit7__WL7HtdqTZWdM_AQcTqZBIUXpdtdeMWp-TUnS-a7D8Mn7Rus9y8UAT4aqX_VdKjXEkGbzVdeXyhmLOtIin1nHgMORqdudrb8IHX04q2HKr7aWEQqZphFbwid0aQYYwdyA5O2flYUrOnI2ruoke4J8vKBOcdtTnaiEmgvN6kjtYJ_KHcJUfwuqoLvCJFMagAwwFMPbpR-wCbx_3u5s7ljiHD6RqbbWVcDc-E-m_rZULTLOU6Y"/>
+</div>
+<span class="text-[#04324c] dark:text-[#f1f7ff] font-['Plus_Jakarta_Sans'] font-black tracking-tight text-xl">Campus Connect</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#006386] dark:text-[#00bdfd] hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="celebration">celebration</span>
+</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 space-y-12 mt-6">
+<!-- Hero Section: Next Big Event -->
+<section class="relative overflow-hidden rounded-xl h-[480px] group">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface via-on-surface/40 to-transparent z-10"></div>
+<img alt="Cultural Fest" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="vibrant music festival stage with colorful lights, cheering crowds, and confetti in a high-energy celebratory atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPFR6WOZTeuSQcApRIZ7_1IE98Bo8yPioXyOckxwZEvtCRJzzN5cierEEBDYSHM6rJs84RlZMb1uFWVXW-4Hy3MrdCZsDS5hcEt3Dtnh1QGn5zYXozY9pq9xeg7leq2W6g5Rs9NIKFhL84IzlmpbysmHA1ojgJeDFMGLx8noqnGYqxRjrPtZ15bQhxL-Ty-gaR0m86i2zgx0hKxCi19bKoW-_IzLsn3A_j_r-tcLeJmRq8DAIlLVkWxNN5L5mrYuptAS9IuTwXX1E"/>
+<div class="absolute inset-0 z-20 flex flex-col justify-end p-8 md:p-12">
+<div class="inline-flex items-center gap-2 bg-primary-container/90 glass-effect px-4 py-1.5 rounded-full mb-4 w-fit">
+<span class="material-symbols-outlined text-[16px] text-on-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-on-primary-container text-[12px] font-bold uppercase tracking-widest">Featured Event</span>
+</div>
+<h1 class="headline-font text-white text-5xl md:text-7xl font-extrabold tracking-tighter mb-4 leading-none">Annual Cultural<br/>Fest 2024</h1>
+<p class="text-white/80 font-body text-lg max-w-xl mb-8">Experience the most energetic weekend of the year. Music, arts, and innovation collide in a celebration of student spirit.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-8 py-4 rounded-full font-headline font-bold text-lg shadow-lg hover:opacity-90 transition-all active:scale-95">
+                        Grab Early Access
+                    </button>
+<button class="bg-white/10 glass-effect text-white px-8 py-4 rounded-full font-headline font-bold text-lg hover:bg-white/20 transition-all active:scale-95 border border-white/20">
+                        View Schedule
+                    </button>
+</div>
+</div>
+</section>
+<!-- Recent Achievements: Bento Grid -->
+<section>
+<div class="flex items-end justify-between mb-8">
+<div>
+<span class="font-label text-primary font-bold tracking-widest uppercase text-xs mb-2 block">Our Pride</span>
+<h2 class="headline-font text-3xl font-extrabold text-on-surface tracking-tight">Recent Achievements</h2>
+</div>
+<button class="text-primary font-headline font-bold flex items-center gap-2 group">
+                    View All Success Stories
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Achievement 1 -->
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10 flex flex-col justify-between h-full min-h-[280px]">
+<div>
+<div class="w-12 h-12 bg-surface-container-high rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="code">code</span>
+</div>
+<h3 class="headline-font text-2xl font-bold text-on-surface mb-2">National Hackathon Gold</h3>
+<p class="text-on-surface-variant font-body">Our engineering team "Binary Stars" secured 1st place in the National Sustainable Tech Challenge.</p>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="portrait of student team member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5LAdnTnv-aT6vdTMLK0K0NxR2JSIVgDYT0wRidK_iGvEa3noUpr4jY8R7kgnVvV783x2VwhQzqsvMEpIqKm_nGMFnkgmup3V-TLm2zAZGr4Jp4qs1PXaTQnwTlPJlbHQIysno5n4w7Zwn2eAmCekHHBmvNovqi5VAGYYj6XO-QHmSt64hwkGz0sCtC-UmeKfeugjhntDa0JFjycN8SD4FhMMADir7nKZ6niQeGEH3BX7wDEPUV1KSBUYWJZ-PcAMj5TJVo957GpM"/>
+<img class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="portrait of student team member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH8xg5frSyOe4NnXGs2eLEtPhcXoXXJN5cI8gHZki_IkyJ50dHeR6P1hI_aBPfxbiiE1nJ-XbvUYpuyPMlpoDKEtnWtSSaWYWUBFC9BJtQzlU1DPda8aiuBCw0AV5BEXOfNeNDjt6AwoiLtx8VXk5a7v2fvtUxP0x854p2ScYOBR0DWp7zcs-Yts5BylCt9B0viFdHXuqPEZUhMke9WPQrPDDYUD5FnIPII94fEqakN0SBf7xgSfWUIwRlRMNFIqaKX3LItjzYhwQ"/>
+<img class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="portrait of student team member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb7f7PTcvkzSJOdEC8gGJ0FXvQouNX7cFsQAdRoUdv0tGXG7ceg5zL1QRuaLevRM0YKfDRgSQmOh7fE4q9OiMxu6EW5xxyVGM5TMD3sCjgGbrgq_wT0bN195QHz80OBbjoXg7po3op9_loHygWXdYBY3iN06e0xRl5Kxcnui6SO1LwXj208WNE_Fk9azs5VPYBpMu4h3NnBMJpkINgDdUHVcowZLGD0TStQkaoV0YgVzXEOUzxHy8oWMUMprrIAqT739cbCQO97uE"/>
+</div>
+<span class="text-xs font-bold text-primary">+2 more contributors</span>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[180px] rotate-12" data-icon="emoji_events">emoji_events</span>
+</div>
+</div>
+<!-- Achievement 2 -->
+<div class="bg-primary-container p-8 rounded-xl flex flex-col justify-between text-on-primary-container relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl mb-6" data-icon="sports_basketball">sports_basketball</span>
+<h3 class="headline-font text-2xl font-bold mb-2">Inter-Collegiate Basket Victory</h3>
+<p class="font-body opacity-80">Azure Lions defeated Zenith University with a record-breaking lead of 24 points.</p>
+</div>
+<div class="mt-8">
+<span class="text-3xl font-black headline-font">82 - 58</span>
+</div>
+</div>
+<!-- Achievement 3 -->
+<div class="bg-secondary-container p-8 rounded-xl flex flex-col justify-between text-on-secondary-container">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6" data-icon="palette">palette</span>
+<h3 class="headline-font text-2xl font-bold mb-2">Global Art Biennale</h3>
+<p class="font-body opacity-80">Three of our fine arts seniors selected for the prestigious Tokyo International Student Showcase.</p>
+</div>
+<button class="mt-8 flex items-center gap-2 font-bold group">
+                        See Portfolio
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="trending_flat">trending_flat</span>
+</button>
+</div>
+<!-- Achievement 4 -->
+<div class="md:col-span-2 bg-surface-container p-8 rounded-xl flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<div class="inline-flex bg-on-surface/10 px-3 py-1 rounded-lg text-[10px] font-bold uppercase tracking-tighter mb-4">Ongoing Research</div>
+<h3 class="headline-font text-2xl font-bold text-on-surface mb-2">Patent for Hybrid Solar Cells</h3>
+<p class="text-on-surface-variant font-body">The Green Lab has filed for a provisional patent on high-efficiency perovskite-based solar arrays.</p>
+</div>
+<div class="w-full md:w-48 h-32 bg-white rounded-lg flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-5xl text-outline" data-icon="science">science</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Hall of Fame Carousel -->
+<section class="bg-gradient-to-b from-transparent to-primary/5 rounded-3xl p-8 -mx-8">
+<div class="mb-8">
+<span class="font-label text-primary font-bold tracking-widest uppercase text-xs mb-2 block">Leading the Way</span>
+<h2 class="headline-font text-3xl font-extrabold text-on-surface tracking-tight">Hall of Fame</h2>
+</div>
+<div class="flex overflow-x-auto gap-6 pb-6 no-scrollbar snap-x">
+<!-- Profile 1 -->
+<div class="flex-shrink-0 w-80 snap-start group">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 relative shadow-xl border-2 border-primary/20 ring-4 ring-primary/5 group"><div class="absolute -top-3 -right-3 w-12 h-12 bg-gradient-to-br from-[#FFD700] via-[#F0E68C] to-[#DAA520] rounded-full flex items-center justify-center shadow-lg border-2 border-white z-30"><span class="material-symbols-outlined text-white text-2xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span></div>
+<div class="w-full aspect-square rounded-xl overflow-hidden mb-6">
+<img alt="Student" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="stylish portrait of a creative female student with artistic flair in a brightly lit studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYZpIlAXvtbOP4AmeQyeXnkebx2tvLxgKhBUiqPfvxLWOJpU8BKlb--sMx3WHU01rE6tLVlp05PkAtby8lNwho8pdS52tjHrkh8lAleywCmzUdiMOVlKJVPQeyE1L8m0afwluuxSgmDt5FDs3hEAwUJ5vYw83NZrs1ezx71CdHXiXBk457uN0fhjDJDVCFjqCITFkmQ0gHAdBbnMGCMApPJ6xo4CMjZmSwPHAYidEYhYgHtguTyTBaBQo-0cZXU_J5n_nHXukXsG0"/>
+</div>
+<div class="flex items-center gap-3 mb-2"><span class="font-label text-[10px] font-black text-primary/60 uppercase tracking-[0.2em]">Premier Academician</span></div>
+<h4 class="headline-font text-xl font-bold text-on-surface text-2xl font-extrabold tracking-tight text-primary mt-2">Elena Rodriguez</h4>
+<p class="text-on-surface-variant text-sm font-body mb-4">Architecture, Year 3</p>
+<div class="bg-surface-container-highest/50 p-3 rounded-lg">
+<p class="text-xs italic text-on-surface">"Innovation is not just about building structures, but building communities."</p>
+</div>
+</div>
+</div>
+<!-- Profile 2 -->
+<div class="flex-shrink-0 w-80 snap-start group">
+<div class="bg-surface-container-low rounded-xl p-6 relative">
+<div class="w-full aspect-square rounded-xl overflow-hidden mb-6">
+<img alt="Student" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="portrait of a focused male student athlete with a professional and determined expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZHmMbM_pBYOuH4y2bTwoO9z1tytkfpZwnn-GBo1TiZHlDcF-lfc7FBj5XvCCxgWgT6iSmSpdqGBg8n3zBTshPHE8cTMYwbuPvldeOOYguitsIRR-182ci1uM65iwH1rN5KHvrAVPNZZICuZAYPgXhQAgiatHZcUpZQiGakV2oMmvRXdD5yXbCSGblZdxumvpucsDHn8x8a07duc0r9FDFfB8pCkDRbqxtGbi3nPmmLKGolffRUnXmbsL-d-UCGFPvh8WBqQBnf0w"/>
+</div>
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="sports_score" style="font-variation-settings: 'FILL' 1;">sports_score</span>
+<span class="font-label text-xs font-bold text-primary uppercase">Sportsman of the Month</span>
+</div>
+<h4 class="headline-font text-xl font-bold text-on-surface">Jordan Chen</h4>
+<p class="text-on-surface-variant text-sm font-body mb-4">Computer Science, Year 2</p>
+<div class="bg-surface-container-highest/50 p-3 rounded-lg">
+<p class="text-xs italic text-on-surface">"Consistency on the track translates directly to precision in the lab."</p>
+</div>
+</div>
+</div>
+<!-- Profile 3 -->
+<div class="flex-shrink-0 w-80 snap-start group">
+<div class="bg-surface-container-low rounded-xl p-6 relative">
+<div class="w-full aspect-square rounded-xl overflow-hidden mb-6">
+<img alt="Student" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="portrait of an expressive female student leader in a modern workspace with natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC07NLlErv-LK_bcqgUcLSKB5X0msZwcbzDygJB_fO0Ce4cHkYer0pIEKL_QKBeMjvO1qiYMdcEiSXlmY8LInVYrkxNAXLfjB_AQYYCg0ZgIvzcnSVbItaCwM5RQSFDzVt3-v5xCwH-sm5E0uevaq4vhytfFVTaPgaOFrBXtoYhNO82S-q8ptoKbACyq-7tCm_b-EBtTKkVM03XJVzF7SIkk-6AtzXDVfPfW5w-n0pLtzz_6n7OqkqRKDziNmYQrnXgDkcmnqpQwYI"/>
+</div>
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="volunteer_activism" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<span class="font-label text-xs font-bold text-primary uppercase">Community Hero</span>
+</div>
+<h4 class="headline-font text-xl font-bold text-on-surface">Maya Patel</h4>
+<p class="text-on-surface-variant text-sm font-body mb-4">Sociology, Year 4</p>
+<div class="bg-surface-container-highest/50 p-3 rounded-lg">
+<p class="text-xs italic text-on-surface">"True success is measured by the number of lives we impact positively."</p>
+</div>
+</div>
+</div>
+<!-- Profile 4 -->
+<div class="flex-shrink-0 w-80 snap-start group">
+<div class="bg-surface-container-low rounded-xl p-6 relative">
+<div class="w-full aspect-square rounded-xl overflow-hidden mb-6">
+<img alt="Student" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="close up portrait of a male engineering student smiling in a high tech workshop environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCcERLjOHhPuN8KATToZczLnBXPPZ_n29kiZFx-b1zsmb2FB2Q57RjBBV0FZyBD2fgOqp-uuUjRh544fp1pCrX35Xdgkl3sN-pGIHMwMsEf0pJxCY4AO-1CsLwq32TP8fjDx51f_ZJao5BQ8f9ZuqHRFoALHMXQOMK-TkA0Xl1zeTj0kAxy4kSCnJJl6-r3s99_cd1shRtHVre649i5HDgpnB5id0SvzAZhSdUBcCvlIu_vYy8jFecAGdx1ZbUnByGhwX64sPkuzM"/>
+</div>
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="lightbulb" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<span class="font-label text-xs font-bold text-primary uppercase">Innovator Award</span>
+</div>
+<h4 class="headline-font text-xl font-bold text-on-surface">Marcus Thorne</h4>
+<p class="text-on-surface-variant text-sm font-body mb-4">Mechanical Eng., Year 3</p>
+<div class="bg-surface-container-highest/50 p-3 rounded-lg">
+<p class="text-xs italic text-on-surface">"Don't just fix problems; engineer better solutions for the future."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section: Masonry Layout -->
+<section class="pb-12">
+<div class="flex items-center justify-between mb-8">
+<div>
+<span class="font-label text-primary font-bold tracking-widest uppercase text-xs mb-2 block">Captured Moments</span>
+<h2 class="headline-font text-3xl font-extrabold text-on-surface tracking-tight">Gallery</h2>
+</div>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+<div class="break-inside-avoid rounded-xl overflow-hidden group">
+<img alt="Graduation" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="students tossing their graduation caps in the air in front of a majestic university building under a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6nY_AGKApCBS4C6ZqgLByLzYAs_j2J2URYaoHb_ZeoWTDMbbV7aObmnUTQkOI7o46esXcYUMOQOd2rhLZvdHYZ7gue5_1ab4OXQcyiZsVBNn5NXiM_pASjyzm-qpcazZe3YdTEOzqZs3zAEIu2Lwo20JZYxYsxWOtI_TltgMlnrQhCDilkqjGrlF3TYET2I9qgLhGIk0XYKBoSljIOATcMu4eh07t4vF2hRB8NZx9OZtR3mKcIxExxVGMwbuPm7lxgPpoa2o7E-w"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden group">
+<img alt="Study Group" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="group of diverse students laughing and working together around a table in a modern bright campus cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf6FrZxGM6zZQIp9FfgDVjoFwPs1AdZQz8uDTLpy16CH3Vlz-RSX3dSXXyK6PzsUMBoUWW11QERk_lR65iJWgXkYDf_85G1vRho8iaqyyq4hcYVNW-ObE3TJa3kHYPQHtRU6xmvYYilWLh4vHteZNFHk3ajEztezZJPNGA-N5zETlz2uLMl5RevK12uLNEjnfVKCTQtlwpdsKoqz1a3-R3OClZlAl0jpNSJpJL4G0Dc-Pvkj3Z8-cxAsjeyAs0PRtcot9uyPpurf8"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden group">
+<img alt="Sports Day" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="dynamic shot of runners on a professional athletics track during an inter-collegiate track meet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnzu-5TdThBA1ctnc5Y_jGOmFyB3iKlXC2ZlUSVMkYSFNEoZ2IoaBqqOf8SY8NUs7JEqf4xUisgcku-XD0_BI6woz1ZE4ztvPfiGpiU395bnx3C9IaLP9BSms4CjE5J9JD_VUCW0VOWPThRzo6doQ4gYuJIYWIhdBv0DkxoIxyu3vX3GQ6AGU8T9yO0UiWQ5R3NbXG8lUSFhNp7EMCPNkieS3RkN8Wj1l6anQoaMu4b4WzQ9qlIlAeTK7LTnl5RguVSixhih9cv9I"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden group relative">
+<img alt="Concert" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="silhouetted student musician playing guitar on stage with colorful atmospheric backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChor6xI7qJLkHuv0-qUw0IRkBHAXtQ5cBRKPxev1QMpMTEEVlqhSGMhmCdP4cMz-NosjYQzZaECgPTlH8ZG8-9bVz5stPVSOTk-TsvvmrR4VnV3EhgQkvtuNs_hfaRR8IgJrj7dy6J3c259IjMRL7NNKxxpsQk0UHGApiuJveRFiTm9AS2r9W43RzATMIzCNjhZFNaBDF3LEM88ao0uDCTkr3OQkhmX93bNMfUzO7vTZRUtmuXenikkmMzZLQKKL9kqOI7ApjKh8I"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden group">
+<img alt="Workshop" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="close up of hands-on electronics workshop with colorful wires and specialized engineering equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQdZYTRBm5pCbRfEybRyGS-RgjNuiMKkff4_2rM7DGU83qGYcrTq7Yohj1yWlXuQkwQDtFAnG4QY-CxLAQ2sXQmlwd8zidfwMSiYFOkSQ3UShvZiLLh3NSk4xWHDv8D4QXR8KIMzYP62RRWmIUDT2nTIhFdDpIEZhEwp79vRgqwGeCRD0SRmp1cHLorl-qX776PQao6sSFVGBiDsLrDYoy358cB1fgMoMMRKPH0HwNYqMJ-oAjfF9y0FqH4ZDA58ZKGTvjFjC3poo"/>
+</div>
+<div class="break-inside-avoid rounded-xl overflow-hidden group">
+<img alt="Team Discussion" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="students engaged in a lively discussion around a whiteboard in a modern glass walled campus meeting room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoXgtFLKSjgIX05wIkD0DfVBogmR1MyxOcLUhY_Aoiahw7QocxnQ5PuP25zx2Vao7r42PQO3UdJKFYcDvLXupDqp1m4xyacMxVWmT_qts5dp6UcEWO_xP_dB37a_VaUDLOgfGAoDYkppaONBL6yhBgnPeR8KLtZtTOEPDaPztzozWch334IltuKKy6MPQyuzbOMaFBG9_gtXoC2Mu6CgQHTUDrQIBxWVUGCiNKOZ5KcSFyqKwx4i3gfa0hcjgtyD0uxhhmonoAgEQ"/>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[24px] bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-8px_24px_rgba(4,50,76,0.06)] flex justify-around items-center px-4 py-3 pb-6 w-full">
+<button class="flex flex-col items-center justify-center text-[#04324c] dark:text-[#f1f7ff] opacity-50 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-[#e7f2ff] dark:bg-[#006386]/20 text-[#006386] dark:text-[#00bdfd] rounded-2xl px-5 py-2 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="event" style="font-variation-settings: 'FILL' 1;">event</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase">Events</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#04324c] dark:text-[#f1f7ff] opacity-50 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase">Map</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#04324c] dark:text-[#f1f7ff] opacity-50 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-widest uppercase">Profile</span>
+</button>
+</nav>
+</body></html>

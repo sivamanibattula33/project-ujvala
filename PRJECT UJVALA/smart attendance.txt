@@ -1,0 +1,43 @@
+smart attendance:
+1.interactive attendance (student profile streak+ Teacher Dashboard Percentage)
+2. Academic score (Mid Internet External Class test Assignment)
+3. Student interest Taker
+4. OD permission automation.
+5. placement guidance and career guidance
+6.events organization (On campus and off campus)
+7. L&F by FI
+8.DIGITAL TOKEN ()
+9.student queries
+
+
+
+
+
+
+STITCH -- UI designing cheyyadaniki mowaa
+JULES KI CONNECT CHEYYALI MOWA (EXPORT OPTION)
+JULES -- DESIGN NI.... FRONTEND CODE GA MARUSTHUNDI MOWAAA
+ZIP FILE DOWNLOAD CHEY MOWAA
+ANTIGRAVITY LOKI ZIP FILE IMPORRT CHEY MOWAAA
+BACKEND KI CODE RAYAMANU.....MOWAA
+
+==================================================
+        UJVALA APP SPECIFIC LINKS                 
+==================================================
+
+1. STUDENT APPLICATION (Mobile Version)
+   - Local Browser Link: http://localhost:5173 
+   - Public Cloud Link (Via Ngrok): https://preorbital-carmelo-slurringly.ngrok-free.dev
+
+2. STANDARD TEACHER DASHBOARD
+   - Link: http://localhost:3001
+   - Login Credentials: Use Employee ID `TCH002` (or similar) with password `password123`
+
+3. HOD (HEAD OF DEPARTMENT) "GOD MODE" DASHBOARD
+   - Link: http://localhost:3001
+   - Login Credentials: You MUST log in with Employee ID `HOD001` and password `password123`
+   - *Note: Logging in as HOD001 automatically switches the UI to the master control view.*
+
+4. DATABASE / BACKEND SERVER
+   - Local Link: http://localhost:3000
+   - Running globally via: Ngrok Tunnel

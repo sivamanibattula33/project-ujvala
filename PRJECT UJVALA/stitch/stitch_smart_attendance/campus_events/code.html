@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Curator - Events</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#c0e1ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "tertiary-container": "#def5f8",
+              "on-tertiary": "#e0f7fa",
+              "on-tertiary-fixed-variant": "#53686b",
+              "surface-container-low": "#e7f2ff",
+              "on-error-container": "#570008",
+              "primary-fixed": "#00bdfd",
+              "error": "#b31b25",
+              "background": "#f1f7ff",
+              "inverse-surface": "#00101c",
+              "on-primary-container": "#003549",
+              "surface-variant": "#c0e1ff",
+              "tertiary-fixed": "#def5f8",
+              "secondary-dim": "#3d469f",
+              "error-dim": "#9f0519",
+              "tertiary-fixed-dim": "#d0e7ea",
+              "outline-variant": "#8db1d1",
+              "on-primary": "#e7f5ff",
+              "inverse-on-surface": "#7da1c0",
+              "secondary-container": "#cbceff",
+              "surface": "#f1f7ff",
+              "primary-container": "#00bdfd",
+              "surface-tint": "#006386",
+              "on-surface-variant": "#3b5f7c",
+              "tertiary": "#4a5f62",
+              "primary-dim": "#005675",
+              "inverse-primary": "#00bdfd",
+              "surface-dim": "#afd9ff",
+              "error-container": "#fb5151",
+              "secondary": "#4953ac",
+              "on-primary-fixed": "#001a27",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#cbe6ff",
+              "secondary-fixed": "#cbceff",
+              "secondary-fixed-dim": "#babfff",
+              "primary": "#006386",
+              "on-surface": "#04324c",
+              "surface-container": "#d6ebff",
+              "on-tertiary-container": "#495e60",
+              "surface-bright": "#f1f7ff",
+              "outline": "#577b98",
+              "on-secondary-fixed": "#1f2882",
+              "on-error": "#ffefee",
+              "on-tertiary-fixed": "#374b4e",
+              "tertiary-dim": "#3e5356",
+              "on-background": "#04324c",
+              "primary-fixed-dim": "#00afea",
+              "on-primary-fixed-variant": "#003e56",
+              "on-secondary-container": "#343d96",
+              "on-secondary": "#f3f1ff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f1f7ff] dark:bg-slate-950 backdrop-blur-xl bg-opacity-80 flex items-center justify-between px-6 h-16 w-full no-border bg-gradient-to-b from-[#f1f7ff] to-transparent">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high ring-2 ring-primary-container/20">
+<img class="w-full h-full object-cover" data-alt="portrait of a smiling university student in a casual blue shirt in a bright modern campus environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZiPkwZNQQ3x508bR6PFlW6wyDevibZUbwHNXEnsqNE2_RwSQWaW3Fh1wUMQ73WGCRXI1L36B8mC_aZR5vJ4d0QaDqYQ9_Rltnif8xO-TUv9h3aKNozx5nUxtSWjGjuWNZvAehY1xudPJZL2CZ4TTtmS_vsgwawOkI6bYBCmEM64TjyIMlDbF41cCTiYrYV0P--h459BMJELTsyM7QAA55tN55ytqSTQZmWbHaYqdWLSkASMPTFLmDH8lMo7aIY41SgiZh_EBq0nQ"/>
+</div>
+<h1 class="text-xl font-extrabold text-[#006386] dark:text-[#00bdfd] tracking-tighter font-headline">Campus Curator</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[#006386] dark:text-[#00bdfd]" data-icon="notifications">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-20 px-6 max-w-5xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-8">
+<span class="text-[10px] font-medium tracking-widest uppercase text-primary/70 font-label mb-2 block">Curation for you</span>
+<h2 class="text-4xl md:text-5xl font-extrabold text-on-surface font-headline tracking-tight leading-[1.1] mb-4">
+                Discover <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Vibrant</span> Campus Life
+            </h2>
+<div class="flex gap-2 overflow-x-auto pb-2 custom-scrollbar">
+<button class="px-6 py-2 bg-primary text-on-primary rounded-full text-sm font-semibold whitespace-nowrap shadow-lg shadow-primary/20">All Events</button>
+<button class="px-6 py-2 bg-surface-container-lowest text-primary rounded-full text-sm font-semibold whitespace-nowrap hover:bg-surface-container-low transition-colors">Hackathons</button>
+<button class="px-6 py-2 bg-surface-container-lowest text-primary rounded-full text-sm font-semibold whitespace-nowrap hover:bg-surface-container-low transition-colors">Workshops</button>
+<button class="px-6 py-2 bg-surface-container-lowest text-primary rounded-full text-sm font-semibold whitespace-nowrap hover:bg-surface-container-low transition-colors">Cultural Fests</button>
+</div>
+</section>
+<!-- Bento Grid Layout for Events -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Featured Event: Large Bento Card -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-2xl bg-surface-container-lowest shadow-[0_8px_24px_rgba(4,50,76,0.06)] h-[420px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="high-tech hackathon atmosphere with blue ambient lighting, multiple monitors, and students collaborating intensely on laptops" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgu_d73Gh5et8Qd5WK0WPCIQKVLKbS1e84q0VSk9yTPGRrs0T-4kjeUrsuO3UQAGzzHbnrZ_pBxtOne8HKJva7Ax0VRcHyBL-181mEywdmzXR1G2MjMmw7cT4Rd0dKLeuE0h9SQkj0ju2oXc4g5WcMP6vatQDQ97TNVGL8nIaWpfRU3Lmh5udospphj56G7Uj9ivZMWOJhEjGDoSSiKGZfvCwrt1ENx_EDLItbC-8uiE3R8UabQDrDKyZ9ZsOayxbZAsf2sw0jquE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Featured</span>
+</div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="event">event</span>
+<p class="text-primary-container font-label text-xs font-semibold uppercase tracking-widest">Oct 24, 2024</p>
+</div>
+<h3 class="text-3xl font-bold text-white font-headline mb-4">Global Tech Summit: Future of AI</h3>
+<div class="flex items-center justify-between">
+<p class="text-white/80 max-w-md text-sm leading-relaxed">Join 500+ developers for a 48-hour sprint building the next generation of neural networks.</p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-3 rounded-full font-bold shadow-xl active:scale-95 transition-transform">Register</button>
+</div>
+</div>
+</div>
+<!-- Small Bento Card: Workshop -->
+<div class="md:col-span-4 group overflow-hidden rounded-2xl bg-surface-container-lowest shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="modern collaborative workspace with whiteboard and students in a design thinking workshop setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3JYjydnY9ZQAcA1lf8dqaxmxT50K4aKmqkwPw5rXarot1bd-kPL51cTjy6kaUxbgHmMbTj8rSZLf6mGyIZ-QLyNSx-HU234QOTWcUXCR9Zft3HdaG2yNmMXNH_XRC0Ltksk-MqFGAj0AsQDFcHX18cco_qpA6Y2iSpgToM9J20kzEhKxxg2WjPZDFP4KF44EGS-WCodMfbvm1NrvO4XoBhDcn7EDBBnFGNm9MuDhja5ZQg58p5E9IZmBF_9NSFb3uEx5VeqjsSeY"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center gap-2 mb-3">
+<span class="bg-tertiary-container text-on-tertiary-container px-2 py-0.5 rounded text-[9px] font-bold uppercase">Workshop</span>
+<span class="text-on-surface-variant font-label text-[10px] font-medium uppercase tracking-tighter">Oct 26 • 2:00 PM</span>
+</div>
+<h3 class="text-lg font-bold text-on-surface font-headline mb-4 leading-tight">Design Thinking 101: Creative Problem Solving</h3>
+<div class="mt-auto">
+<button class="w-full py-2 bg-surface-container-high text-primary rounded-full font-bold text-sm hover:bg-surface-container-highest transition-colors active:scale-95">Register</button>
+</div>
+</div>
+</div>
+<!-- Wide Bento Card: Cultural Fest -->
+<div class="md:col-span-12 group overflow-hidden rounded-2xl bg-surface-container-lowest shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col md:flex-row h-auto md:h-64">
+<div class="w-full md:w-2/5 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="vibrant outdoor university concert with colorful stage lights and silhouettes of students dancing at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcyNiAamE_walmJpjWWyF60rQFtzfgQ0BKN3wNd3i6JXUXX1xtMhF96rdnK2wFYMWwMwHZHo2pvJwr7tqQQMTd5FHR_uJjuojdkXlwdtPLK1t8bc2qXUyOc1NEofhp-YE14bWkyw9PFR9LBIsM2AfF0GgNNkesMoM6ftGIy6uslBPAed_Xc4c1cCyyj6VuOJy6DbUzo2jHt0w2-PjPXAAbOffSG9zCT3AbZt8o6c2EBy9m9AqalNbtLzcsWnE25bjWsOExbTIgR1Q"/>
+</div>
+<div class="p-8 w-full md:w-3/5 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-[#e7f2ff] dark:bg-[#006386]/20 text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Annual Fest</span>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+<span class="text-xs font-medium">Main Stadium</span>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface font-headline mb-2 leading-tight">Euphoria '24: Music &amp; Arts Festival</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed max-w-xl">A three-day celebration of talent, diversity, and rhythm featuring local indie bands and international performers.</p>
+<div class="flex items-center gap-4">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-3 rounded-full font-bold shadow-lg active:scale-95 transition-transform">Register Now</button>
+<div class="flex -space-x-3">
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="student profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtwBb6jGhwXi-_VOsAzAURQ3m2U7wWg22iIF--qd2bUgX9edXvvTSuPu_oSs7gDZ9bUAx2P56xJLuyZ0H9Ie_IKytMUa5B0eoVNZRpoML8uVEIoYcbMBzrAhU5B1SMG_sge5ZpCNcM-hF8cka7L2NDeFyjvRKrmshO30K3FUmcgVYfhOs1NdVncFfwIzrduGEN9EVM8Z6v09vLlrFYn0u-qN-ukNiLRsc1-30xhWmzCRiGmSVZ0PgRpdwUYO2a3VtT25W16wXLGek"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="student profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd28CcnBfIpdgQGNeh5UFXnQSXjHXUN6nP-10_N3dcXQwZPKviFoFEl9U3gKG_242Fpk4KD5hW-1WtwlKZcFEzBgJjJEc3TFP9qC7-Plaq4MuimGenBaGSFq0WKduV16BTaTp52pi-SETlgriyidkgxT0b3fLaEHshZOq_2hDYBnGTd_I1G4rtOfTcNjKHDcsjeNoZaekBzuug4MP-e9uEoAQCLlahGkKJCgrj_1E9HN2by9iXZP_y96dRLFIwUX8k5KfDiFnvbw8"/>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center text-[10px] font-bold text-primary">+82</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Square Bento: Tech Workshop -->
+<div class="md:col-span-4 group overflow-hidden rounded-2xl bg-surface-container-lowest shadow-[0_8px_24px_rgba(4,50,76,0.06)] flex flex-col">
+<div class="h-40 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="close up of code on a screen with soft bokeh of a classroom background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlK-RXrZS3Dykj3r8GIzmcG5mnsFCo6-fcpeoS5MTzli5zpwovOWm1S2niyF5WSzXcFnVIbu0cJsmJWygWkfnJcDehuFA0RFrG2g2y7sgQgL2C-FzqBXHKLfLWWbKiMQ4vOoPmeinfjPfbflGxkacQFKku59ZNgfOgdk8-bVDzPpOcLO932c_JGWL7bTu9p2GnoG9YUK93TOGi3fpp1GZVsXDqrzKNZ_hRDrl5AD8ksy-hzzS1T3kx8TU29LL_UCjDyJkAUMwGuQ0"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-on-surface font-headline mb-2 leading-tight">Advanced Cloud Infrastructure</h3>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-xs text-primary" data-icon="calendar_today">calendar_today</span>
+<span class="text-xs text-on-surface-variant font-medium">Nov 02 • 10:00 AM</span>
+</div>
+<button class="w-full py-2 bg-surface-container-low text-primary rounded-full font-bold text-sm hover:bg-surface-container-high transition-colors active:scale-95">Register</button>
+</div>
+</div>
+<!-- Medium Bento: Gaming Tournament -->
+<div class="md:col-span-8 group overflow-hidden rounded-2xl bg-on-surface shadow-2xl flex flex-col md:flex-row relative">
+<div class="absolute top-0 right-0 p-4 z-10">
+<span class="bg-error-container text-on-error px-2 py-1 rounded text-[10px] font-bold uppercase animate-pulse">Hot</span>
+</div>
+<div class="w-full md:w-1/2 overflow-hidden">
+<img class="w-full h-full object-cover opacity-80 transition-transform duration-500 group-hover:scale-110" data-alt="competitive esports gaming arena setup with neon purple and blue lighting and gaming peripherals" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdgYXXckyfip7tznoOrDGJYfcOD77F5_kD9_IWPUR2ol17rUe2a4BVGaJSB-XnSbLqRUFg2b9tZKkTmYhs8A7aRQ_d_UxONXmT2lOcXfz1Xr6JgBbOqmf9JkVSqTDb_6ARGle_ZjB_iMLpE4ISZq9jlN-Z3TuzabbGONI2JlY0kudvV-wo_2nDcFFQCy12WEnYEAJ6AdSNEPtgOww29_5TWn1lfmCy7H3JT6wBCxKBIH9ku-RxphzT3zZMk1XS6lWTEvdQShQaOQE"/>
+</div>
+<div class="p-8 w-full md:w-1/2 bg-on-surface flex flex-col justify-center">
+<p class="text-primary-container font-label text-[10px] font-bold uppercase tracking-[0.2em] mb-2">Esports Series</p>
+<h3 class="text-2xl font-bold text-white font-headline mb-4 leading-tight">Valorant Inter-College Championship</h3>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-2 text-white/60">
+<span class="material-symbols-outlined text-sm" data-icon="emoji_events">emoji_events</span>
+<span class="text-xs font-medium">$5,000 Prize Pool</span>
+</div>
+<div class="flex items-center gap-2 text-white/60">
+<span class="material-symbols-outlined text-sm" data-icon="groups">groups</span>
+<span class="text-xs font-medium">16 Teams Remaining</span>
+</div>
+</div>
+<button class="w-full py-3 bg-white text-on-surface rounded-full font-bold text-sm hover:bg-surface-container-high transition-colors active:scale-95">Join Tournament</button>
+</div>
+</div>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-12 mb-16 flex justify-center">
+<button class="flex items-center gap-2 text-primary font-bold hover:opacity-70 transition-opacity">
+<span>View All Events</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[24px] bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg flex justify-around items-center px-4 py-3 pb-safe w-full no-border shadow-[0_-8px_24px_rgba(4,50,76,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 p-2 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#e7f2ff] dark:bg-[#006386]/20 text-[#006386] dark:text-[#00bdfd] rounded-2xl px-4 py-1 active:scale-90 transition-transform duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="event" style="font-variation-settings: 'FILL' 1;">event</span>
+<span class="font-['Inter'] text-[10px] font-bold tracking-wide uppercase mt-1">Events</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 p-2 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">OD</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 p-2 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Queries</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 p-2 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="alt_route">alt_route</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Career</span>
+</div>
+</nav>
+<!-- Floating Action Button - Suppression Rule: Only on Home/Dash. 
+         Wait, let's keep it for "Propose Event" if appropriate? 
+         Rule says suppress on "Details" and "Transactional". This is a feed, but let's stick to the prompt's cleaner view. -->
+</body></html>

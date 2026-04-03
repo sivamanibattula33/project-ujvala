@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Curator - Apply for OD</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "surface-container-highest": "#c0e1ff",
+                "on-secondary-fixed-variant": "#3e47a0",
+                "tertiary-container": "#def5f8",
+                "on-tertiary": "#e0f7fa",
+                "on-tertiary-fixed-variant": "#53686b",
+                "surface-container-low": "#e7f2ff",
+                "on-error-container": "#570008",
+                "primary-fixed": "#00bdfd",
+                "error": "#b31b25",
+                "background": "#f1f7ff",
+                "inverse-surface": "#00101c",
+                "on-primary-container": "#003549",
+                "surface-variant": "#c0e1ff",
+                "tertiary-fixed": "#def5f8",
+                "secondary-dim": "#3d469f",
+                "error-dim": "#9f0519",
+                "tertiary-fixed-dim": "#d0e7ea",
+                "outline-variant": "#8db1d1",
+                "on-primary": "#e7f5ff",
+                "inverse-on-surface": "#7da1c0",
+                "secondary-container": "#cbceff",
+                "surface": "#f1f7ff",
+                "primary-container": "#00bdfd",
+                "surface-tint": "#006386",
+                "on-surface-variant": "#3b5f7c",
+                "tertiary": "#4a5f62",
+                "primary-dim": "#005675",
+                "inverse-primary": "#00bdfd",
+                "surface-dim": "#afd9ff",
+                "error-container": "#fb5151",
+                "secondary": "#4953ac",
+                "on-primary-fixed": "#001a27",
+                "surface-container-lowest": "#ffffff",
+                "surface-container-high": "#cbe6ff",
+                "secondary-fixed": "#cbceff",
+                "secondary-fixed-dim": "#babfff",
+                "primary": "#006386",
+                "on-surface": "#04324c",
+                "surface-container": "#d6ebff",
+                "on-tertiary-container": "#495e60",
+                "surface-bright": "#f1f7ff",
+                "outline": "#577b98",
+                "on-secondary-fixed": "#1f2882",
+                "on-error": "#ffefee",
+                "on-tertiary-fixed": "#374b4e",
+                "tertiary-dim": "#3e5356",
+                "on-background": "#04324c",
+                "primary-fixed-dim": "#00afea",
+                "on-primary-fixed-variant": "#003e56",
+                "on-secondary-container": "#343d96",
+                "on-secondary": "#f3f1ff"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f7ff;
+            color: #04324c;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-[#f1f7ff] dark:bg-slate-950 backdrop-blur-xl bg-opacity-80 flex items-center justify-between px-6 h-16 w-full no-border bg-gradient-to-b from-[#f1f7ff] to-transparent">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Portrait of a young university student with a friendly expression in a modern campus setting, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxYhnJUMqlhx3mL3Nebj-MjopbRRilNdG2qGEZKFuzcb0yvirt2bYtsOVc-iIdwxXbqU3PoGp0mnzJXkBdZRXINtNtEbptGFzGrKk3QYw6PMFf_rghYJTSP4Mz4I3sWilClf7DuwKmQy15-iV4-7YDGZlbUqXqrhMHm2hnP2Hc2IZh4jo6rtI2DfrSmZApIA04WYOkxo1e9YY8_8tgB4nzA4xhaCJaTC6XUqdIo-78iI6r9L2o40tZ_Flxt7yEgqxYdgnq_I6paW0"/>
+</div>
+<h1 class="font-headline font-extrabold text-[#006386] dark:text-[#00bdfd] tracking-tighter text-xl">Campus Curator</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center text-[#006386] active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Header Section -->
+<section class="mb-8">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-primary mb-2">Apply for OD</h2>
+<p class="text-on-surface-variant text-sm font-medium leading-relaxed">Request On-Duty permission for academic or extracurricular university events.</p>
+</section>
+<!-- OD Form Section -->
+<section class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_8px_24px_rgba(4,50,76,0.06)] mb-10">
+<form class="space-y-6">
+<!-- Event Name -->
+<div class="space-y-2">
+<label class="font-label text-[10px] font-medium tracking-wide uppercase text-on-surface-variant ml-1">Event Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary-container transition-all" placeholder="e.g. National Tech Symposium 2024" type="text"/>
+</div>
+<!-- Date & Duration Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="font-label text-[10px] font-medium tracking-wide uppercase text-on-surface-variant ml-1">Date</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary-container transition-all appearance-none" type="date"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-primary opacity-50 pointer-events-none" data-icon="calendar_today">calendar_today</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] font-medium tracking-wide uppercase text-on-surface-variant ml-1">Duration (Hours/Days)</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary-container transition-all" placeholder="e.g. 2 Days" type="text"/>
+</div>
+</div>
+<!-- Reason -->
+<div class="space-y-2">
+<label class="font-label text-[10px] font-medium tracking-wide uppercase text-on-surface-variant ml-1">Reason for OD</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-primary-container transition-all resize-none" placeholder="Explain your participation role..." rows="3"></textarea>
+</div>
+<!-- Document Upload -->
+<div class="space-y-2">
+<label class="font-label text-[10px] font-medium tracking-wide uppercase text-on-surface-variant ml-1">Supporting Document</label>
+<div class="border-2 border-dashed border-surface-container-highest rounded-xl p-8 flex flex-col items-center justify-center bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary text-3xl mb-2 group-hover:scale-110 transition-transform" data-icon="cloud_upload">cloud_upload</span>
+<p class="text-xs font-semibold text-primary">Tap to upload invitation or proof</p>
+<p class="text-[10px] text-on-surface-variant mt-1">PDF, JPG up to 5MB</p>
+<input class="hidden" type="file"/>
+</div>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold py-4 rounded-full shadow-lg shadow-primary/20 active:scale-95 transition-all flex items-center justify-center gap-2" type="submit">
+<span>Submit Application</span>
+<span class="material-symbols-outlined text-lg" data-icon="send">send</span>
+</button>
+</form>
+</section>
+<!-- Recent Applications -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline text-xl font-bold text-on-surface">Recent Applications</h3>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary bg-primary-container/30 px-3 py-1 rounded-full">View History</span>
+</div>
+<div class="space-y-4">
+<!-- Application Item 1 -->
+<div class="bg-surface-container-low rounded-2xl p-4 flex items-center justify-between group hover:bg-surface-container-highest transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm text-on-surface">Inter-College Hackathon</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-[10px] font-medium text-on-surface-variant">Oct 24, 2023</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-[10px] font-bold text-primary">Pending Review</span>
+</div>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<!-- Application Item 2 -->
+<div class="bg-surface-container-low rounded-2xl p-4 flex items-center justify-between group hover:bg-surface-container-highest transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-tertiary-dim shadow-sm">
+<span class="material-symbols-outlined" data-icon="task_alt">task_alt</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm text-on-surface">Sports Meet - Finals</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-[10px] font-medium text-on-surface-variant">Oct 18, 2023</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-[10px] font-bold text-[#006386]">Approved</span>
+</div>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[24px] bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg flex justify-around items-center px-4 py-3 pb-safe w-full no-border shadow-[0_-8px_24px_rgba(4,50,76,0.06)] shadow-2xl">
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Events</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#e7f2ff] dark:bg-[#006386]/20 text-[#006386] dark:text-[#00bdfd] rounded-2xl px-4 py-1 active:scale-90 transition-transform duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-['Inter'] text-[10px] font-bold tracking-wide uppercase mt-1">OD</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Queries</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#04324c] dark:text-slate-400 opacity-60 hover:bg-[#f1f7ff] dark:hover:bg-slate-800 transition-colors active:scale-90 duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="alt_route">alt_route</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Career</span>
+</div>
+</nav>
+</body></html>
